@@ -1,5 +1,13 @@
 # Open Charade
 
+## 1.4.1
+
+Update checks compare two GitHub responses and show both the installed and available versions.
+
+Opdateringstjek sammenligner to svar fra GitHub og viser både den installerede og den tilgængelige version.
+
+La recherche de mises à jour compare deux réponses de GitHub et affiche les versions installée et disponible.
+
 ## 1.4
 
 Swipe right for settings and version history. Calibrate your resting angle. Choose from 10 classics and 11 themed decks, including Disney and Marvel film subcategories. 1,530 cards per language.

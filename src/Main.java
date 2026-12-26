@@ -217,7 +217,7 @@ public class Main extends Activity implements SensorEventListener {
   line(p,btn(t("‹  Kategorier","‹  Categories","‹  Catégories"),PANEL,this::closeMenu));
   line(p,btn(settingsTitle(),VIOLET,()->{closeMenu();settings();}));
   line(p,btn(historyTitle(),PANEL,()->{closeMenu();history();}));
-  line(p,label("v1.4",15,MUTED));
+  line(p,label("v1.4.1",15,MUTED));
   root.addView(shade);scroll.setTranslationX(-width);scroll.animate().translationX(0).setDuration(180).start();
  }
  void refreshOptions(){if(global)settings();else setup();}
@@ -266,6 +266,7 @@ public class Main extends Activity implements SensorEventListener {
   LinearLayout p=page(6,PAPER,true);
   line(p,btn("‹   "+t("Tilbage","Back","Retour"),PANEL,this::home));
   line(p,heading(historyTitle()));
+  line(p,label(t("Installeret","Installed","Installée")+"   ·   1.4.1",16,MUTED));
   line(p,btn(t("Søg efter opdateringer","Check for updates","Vérifier les mises à jour"),LIME,()->Updates.check(this)));
   try(java.io.BufferedReader in=new java.io.BufferedReader(new java.io.InputStreamReader(getAssets().open("history.txt"),"UTF-8"))){
    String version;
@@ -574,6 +575,7 @@ public class Main extends Activity implements SensorEventListener {
   if(tone!=null)tone.release();super.onDestroy();
  }
 }
+
 
 
 

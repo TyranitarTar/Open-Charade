@@ -7,6 +7,12 @@ public class Check {
  public static void main(String[] args)throws Exception{
   check(Release.newer("1.10","1.9")&&Release.newer("1.3.1","1.3")&&!Release.newer("1.3","1.3.0")&&!Release.newer("1.2","1.3"));
   try{Release.url("../other");throw new AssertionError();}catch(IllegalArgumentException expected){}
+  check(Release.newer("1.4","1.3")&&Release.newer("1.4.1","1.4"));
+  check("1.4.1".equals(Release.latest("1.4","1.4.1")));
+  check("1.4.1".equals(Release.latest("1.4.1","1.4")));
+  check("1.4.1".equals(Release.latest(null,"1.4.1")));
+  check("1.4.1".equals(Release.latest("1.4.1",null)));
+  try{Release.latest(null,null);throw new AssertionError();}catch(IllegalArgumentException expected){}
   ZipFile apk=new ZipFile("OpenCharade.apk");
   check(apk.getEntry("classes.dex")!=null);
   List<Game.Deck> decks=Game.read(apk.getInputStream(apk.getEntry("assets/cards.txt")));
@@ -45,7 +51,7 @@ public class Check {
    check(words.size()==1530);
   }
   try(BufferedReader in=new BufferedReader(new InputStreamReader(apk.getInputStream(apk.getEntry("assets/history.txt")),"UTF-8"))){
-   for(String version:new String[]{"1.4","1.3","1.2","1.1","1.0"}){
+   for(String version:new String[]{"1.4.1","1.4","1.3","1.2","1.1","1.0"}){
     check(version.equals(in.readLine()));
     for(int i=0;i<3;i++)check(in.readLine().length()>20);
    }
@@ -113,9 +119,10 @@ public class Check {
   Game g=new Game();g.end=10000;
   check(g.left(100)==9900&&g.answer(1,200)&&g.answer(-1,9999)&&!g.answer(1,10000));
   check(g.score==1&&g.results.size()==2&&g.left(10001)==0);
-  System.out.println("PASS: APK contents, 1530 x 3, history, upgrade keys, art, timer, refill, shuffle, 51 offsets, film groups, 2601 tilt pairs, score, deadline");
+  System.out.println("PASS: update comparison and fallback, APK contents, 1530 x 3, history, upgrade keys, art, timer, refill, shuffle, 51 offsets, film groups, 2601 tilt pairs, score, deadline");
  }
 }
+
 
 
 

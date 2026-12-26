@@ -18,6 +18,9 @@ final class Updates {
   HttpsURLConnection c=(HttpsURLConnection)new URL(url).openConnection();
   c.setConnectTimeout(10000);c.setReadTimeout(20000);
   c.setUseCaches(false);c.setInstanceFollowRedirects(false);
+  c.setRequestProperty("User-Agent","OpenCharade-Android");
+  c.setRequestProperty("Cache-Control","no-cache");
+  if(url.equals(Release.CONTENTS))c.setRequestProperty("Accept","application/vnd.github.raw+json");
   try{
    if(c.getResponseCode()!=200)throw new IOException();
    try(InputStream in=c.getInputStream()){
@@ -50,18 +53,40 @@ final class Updates {
    }
   }).start();
  }
+ private static JSONObject read(String endpoint){
+  try{
+   ByteArrayOutputStream data=new ByteArrayOutputStream();
+   get(endpoint,data,4096);
+   JSONObject info=new JSONObject(data.toString("UTF-8"));
+   Release.parts(info.getString("version"));
+   return info;
+  }catch(Exception unavailable){return null;}
+ }
  static void check(Main a){
   run(a,a.t("Søger …","Checking …","Recherche …"),()->{
-   ByteArrayOutputStream data=new ByteArrayOutputStream();
-   get(Release.API+"latest.json",data,4096);
-   JSONObject info=new JSONObject(data.toString("UTF-8"));
-   String tag=info.getString("version");
    String current=a.getPackageManager().getPackageInfo(a.getPackageName(),0).versionName;
-   if(!Release.newer(tag,current))return ()->message(a,a.t("Du har nyeste version.","You’re up to date.","Version à jour."));
-   return ()->new AlertDialog.Builder(a).setTitle("Open Charade "+tag)
-    .setMessage(info.optString(new String[]{"da","en","fr"}[a.lang],""))
-    .setPositiveButton(a.t("Hent","Download","Télécharger"),(d,i)->download(a,tag))
-    .setNegativeButton(android.R.string.cancel,null).show();
+   JSONObject raw=read(Release.API+"latest.json");
+   JSONObject api=read(Release.CONTENTS);
+   String first=raw==null?null:raw.getString("version");
+   String second=api==null?null:api.getString("version");
+   String tag=Release.latest(first,second);
+   JSONObject info=tag.equals(second)?api:raw;
+   boolean update=Release.newer(tag,current);
+   boolean confirmed=tag.equals(current)&&tag.equals(first)&&tag.equals(second);
+   String status=update?a.t("Ny version","Update available","Mise à jour disponible"):
+    confirmed?a.t("Du har nyeste version","You’re up to date","Version à jour"):
+     a.t("Tjek igen om lidt","Check again shortly","Réessaie dans un instant");
+   String detail=a.t("Installeret","Installed","Installée")+"   "+current+"\\n"+
+    a.t("På GitHub","On GitHub","Sur GitHub")+"   "+tag+"\\n\\n"+
+    (update?info.optString(new String[]{"da","en","fr"}[a.lang],""):
+     a.t("Nye versioner kan tage nogle minutter at blive synlige.","New versions may take a few minutes to appear.","Une nouvelle version peut prendre quelques minutes à apparaître."));
+   return ()->{
+    AlertDialog.Builder dialog=new AlertDialog.Builder(a).setTitle(status).setMessage(detail);
+    if(update)dialog.setPositiveButton(a.t("Hent","Download","Télécharger"),(d,i)->download(a,tag))
+     .setNegativeButton(android.R.string.cancel,null);
+    else dialog.setPositiveButton("OK",null);
+    dialog.show();
+   };
   });
  }
  private static void download(Main a,String tag){
@@ -94,3 +119,5 @@ final class Updates {
    }).show();
  }
 }
+
+

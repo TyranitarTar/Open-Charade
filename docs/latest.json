@@ -1,7 +1,7 @@
 {
-  "sha256": "5d15394b2189f482fd6a809edf106501dcb84b00d9aa852e8c5445ccc86478aa",
-  "en": "Swipe right for settings and version history. Calibrate your resting angle. Choose from 10 classics and 11 themed decks, including Disney and Marvel film subcategories. 1,530 cards per language.",
-  "fr": "Balaye vers la droite pour ouvrir les réglages et l’historique. Calibre ta position de repos. Découvre 10 classiques et 11 thèmes, dont Disney et Marvel avec des sous-catégories. 1 530 cartes par langue.",
-  "da": "Stryg mod højre for indstillinger og historik. Kalibrer din egen hvilestilling. Vælg mellem 10 klassikere og 11 temaer, herunder Disney og Marvel med underkategorier. 1.530 kort på hvert sprog.",
-  "version": "1.4"
+  "da": "Opdateringstjek sammenligner to svar fra GitHub og viser både den installerede og den tilgængelige version.",
+  "fr": "La recherche de mises à jour compare deux réponses de GitHub et affiche les versions installée et disponible.",
+  "sha256": "44463333160faff6f562c9953f26ae2b6d549e193cabc08bc81e64622fe2011a",
+  "en": "Update checks compare two GitHub responses and show both the installed and available versions.",
+  "version": "1.4.1"
 }

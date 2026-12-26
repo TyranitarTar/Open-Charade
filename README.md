@@ -1,8 +1,8 @@
 # Open Charade
 
-A free, offline charades game for Android 8+. One player holds the screen facing out at their forehead while everyone else gives clues. Tilt the screen down for correct and up to pass. Return to vertical between answers.
+A free, offline charades game for Android 8+. One player holds the screen facing out at their forehead while everyone else gives clues. Tilt the screen down for correct and up to pass. Return to your neutral angle between answers.
 
-**[Download Open Charade 1.4](https://raw.githubusercontent.com/TyranitarTar/Open-Charade/main/docs/OpenCharade-1.4.apk)** · [Version history](CHANGELOG.md)
+**[Download Open Charade 1.4.1](https://raw.githubusercontent.com/TyranitarTar/Open-Charade/main/docs/OpenCharade-1.4.1.apk)** · [Version history](CHANGELOG.md)
 
 - 1,530 cards in English, Danish and French, across 10 classics and 11 themed decks, with a shuffle mode
 - 5–3600 second rounds, optional sound and button controls
@@ -28,4 +28,5 @@ Card rows in assets/cards.txt are Danish, English and French separated by |. Cat
 ## Publishing
 
 Serve the docs directory from main using GitHub Pages. See [the publishing guide](PUBLISH.md). Only distribute builds signed with the original certificate for this package. Never commit keystores, SDKs or local credentials.
+
 

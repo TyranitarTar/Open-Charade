@@ -1,3 +1,7 @@
+1.4.1
+Opdateringstjek sammenligner to svar fra GitHub og viser både den installerede og den tilgængelige version.
+Update checks compare two GitHub responses and show both the installed and available versions.
+La recherche de mises à jour compare deux réponses de GitHub et affiche les versions installée et disponible.
 1.4
 Stryg mod højre for indstillinger og historik. Kalibrer din egen hvilestilling. Vælg mellem 10 klassikere og 11 temaer, herunder Disney og Marvel med underkategorier. 1.530 kort på hvert sprog.
 Swipe right for settings and version history. Calibrate your resting angle. Choose from 10 classics and 11 themed decks, including Disney and Marvel film subcategories. 1,530 cards per language.
