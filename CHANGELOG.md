@@ -1,5 +1,13 @@
 # Open Charade
 
+## 1.4
+
+Swipe right for settings and version history. Calibrate your resting angle. Choose from 10 classics and 11 themed decks, including Disney and Marvel film subcategories. 1,530 cards per language.
+
+Stryg mod højre for indstillinger og historik. Kalibrer din egen hvilestilling. Vælg mellem 10 klassikere og 11 temaer, herunder Disney og Marvel med underkategorier. 1.530 kort på hvert sprog.
+
+Balaye vers la droite pour ouvrir les réglages et l’historique. Calibre ta position de repos. Découvre 10 classiques et 11 thèmes, dont Disney et Marvel avec des sous-catégories. 1 530 cartes par langue.
+
 ## 1.3
 
 Tilt Party is now Open Charade. Pick 15°, 25° or 40°, set each direction separately and practice before you play. Check for new versions here.

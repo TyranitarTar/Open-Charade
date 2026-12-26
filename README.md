@@ -2,16 +2,20 @@
 
 A free, offline charades game for Android 8+. One player holds the screen facing out at their forehead while everyone else gives clues. Tilt the screen down for correct and up to pass. Return to vertical between answers.
 
-**[Download Open Charade 1.3](https://raw.githubusercontent.com/TyranitarTar/Open-Charade/main/docs/OpenCharade-1.3.apk)** · [Version history](CHANGELOG.md)
+**[Download Open Charade 1.4](https://raw.githubusercontent.com/TyranitarTar/Open-Charade/main/docs/OpenCharade-1.4.apk)** · [Version history](CHANGELOG.md)
 
-- 600 cards in English, Danish and French, across 20 categories and a mixed deck
+- 1,530 cards in English, Danish and French, across 10 classics and 11 themed decks, with a shuffle mode
 - 5–3600 second rounds, optional sound and button controls
 - Light (15°), Normal (25°) and Firm (40°) tilt presets
 - Independent angles from 10° to 60° for correct and pass. Choose a category, open **Tilt sensitivity**, select **Custom**, then **Test tilt** and **Save**.
 
+Swipe right on the category screen or tap ☰. Open **Settings → Tilt sensitivity → Calibrate neutral**. Hold the phone at your forehead and keep still after the countdown. Your natural angle (up to 25° either way) becomes neutral. Test and save. To undo, select **Reset to vertical** and save.
+
+Select Disney films or Marvel films to choose a film group. The titles are provided as text prompts. This independent game is not affiliated with the studios.
+
 ## Installation and updates
 
-Version 1.3 replaces Tilt Party on devices using the same signing certificate. Install this APK manually once. Subsequent versions can be checked from **Version history → Check for updates**. Android asks before installation. If an update fails signature verification, do not uninstall the existing app to bypass the warning.
+Version 1.4 replaces Tilt Party on devices using the same signing certificate. Install this APK manually once. Subsequent versions can be checked from **Version history → Check for updates**. Android asks before installation. If an update fails signature verification, do not uninstall the existing app to bypass the warning.
 
 Games and preferences stay on your phone. The app contacts GitHub only for user-requested updates. No ads or analytics. This is a direct-download build signed with the project's original local test key. It has not been tested on every device.
 
@@ -24,3 +28,4 @@ Card rows in assets/cards.txt are Danish, English and French separated by |. Cat
 ## Publishing
 
 Serve the docs directory from main using GitHub Pages. See [the publishing guide](PUBLISH.md). Only distribute builds signed with the original certificate for this package. Never commit keystores, SDKs or local credentials.
+

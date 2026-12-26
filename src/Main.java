@@ -43,11 +43,12 @@ public class Main extends Activity implements SensorEventListener {
   lang=prefs.getInt("lang",locale.equals("da")?0:locale.equals("fr")?2:1);
   seconds=prefs.getInt("time",60);
   sound=prefs.getBoolean("sound",true);
+  zero=prefs.getInt("neutral",0);
   downAngle=prefs.getInt("down",25);upAngle=prefs.getInt("up",25);
   motion=prefs.getBoolean("tiltOnly",true);
   try{decks=Game.read(getAssets().open("cards.txt"));}catch(Exception e){throw new RuntimeException(e);}
   display=new Typeface.Builder(getAssets(),"fredoka.ttf").setFontVariationSettings("'wght' 650").build();
-  Game.Deck mix=new Game.Deck(new String[]{"","Godt blandet","Party mix","Mélange surprise"});
+  Game.Deck mix=new Game.Deck(new String[]{"","Alle kategorier","All categories","Toutes catégories"});
   for(Game.Deck d:decks)mix.cards.addAll(d.cards);
   mixIndex=decks.size();decks.add(mix);art=new Bitmap[decks.size()];
   for(int j=0;j<art.length;j++){
@@ -99,7 +100,7 @@ public class Main extends Activity implements SensorEventListener {
   phase=state;handler.removeCallbacksAndMessages(null);sensors.unregisterListener(this);
   root.removeAllViews();root.setBackgroundColor(bg);
   getWindow().getDecorView().setSystemUiVisibility(0);
-  if(state==2||state==3||state==8)getWindow().addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON);
+  if(state==2||state==3||state==8||state==11)getWindow().addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON);
   else getWindow().clearFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON);
   LinearLayout p=box(false);int n=dp(scroll?14:6);p.setPadding(n,n,n,n);
   if(scroll){
@@ -134,50 +135,132 @@ public class Main extends Activity implements SensorEventListener {
  String count(int k){
   return decks.get(k).cards.size()+t(" kort"," cards"," cartes");
  }
- LinearLayout tile(int k){
-  LinearLayout tile=box(k==mixIndex);round(tile,k==mixIndex?LIME:colors[k%10],24);
-  LinearLayout copy=box(false);
-  add(copy,fit(decks.get(k).title[lang+1],k==mixIndex?25:20,INK),33,0,0);
-  add(copy,label(count(k)+(k==mixIndex?"   →":""),14,INK),27,0,0);
-  if(k==mixIndex){
-   add(tile,copy,84,1.3f,4);add(tile,sticker(k),96,1,0);
-  }else{
-   add(tile,sticker(k),86,0,0);add(tile,copy,60,0,0);
-  }
-  tile.setElevation(dp(3));tile.setFocusable(true);press(tile);
-  tile.setOnClickListener(v->{index=k;setup();});return tile;
- }
- void home(){
-  portrait();
-  LinearLayout p=page(0,PAPER,true),top=box(true);
-  TextView title=fit("Open Charade",34,LIME);title.setRotation(-4);
-  title.setGravity(Gravity.START|Gravity.CENTER_VERTICAL);
-  add(top,title,64,2.4f,0);
-  add(top,btn(new String[]{"DA","EN","FR"}[lang],PANEL,()->{
-   new AlertDialog.Builder(this).setItems(new String[]{"Dansk","English","Français"},(d,i)->{
-    lang=i;prefs.edit().putInt("lang",i).apply();home();
-   }).show();
-  }),50,1,3);
-  TextView audio=btn(sound?"♫":"×",sound?LIME:PANEL,()->{
-   sound=!sound;prefs.edit().putBoolean("sound",sound).apply();beep(1);home();
-  });
-  audio.setTypeface(Typeface.DEFAULT_BOLD);audio.setTextSize(24);
-  audio.setContentDescription(sound?t("Slå lyd fra","Mute","Couper le son"):t("Slå lyd til","Enable sound","Activer le son"));
-  add(top,audio,50,1,3);line(p,top);
-  line(p,tile(mixIndex));
-  line(p,heading(t("Vælg en kategori","Pick a category","Choisis une catégorie")));
-  LinearLayout filters=box(true);
-  add(filters,btn(t("Alle 20","All 20","Les 20"),newOnly?PANEL:LIME,()->{newOnly=false;home();}),50,1,3);
-  add(filters,btn(t("10 nye","10 new","10 nouveautés"),newOnly?LIME:PANEL,()->{newOnly=true;home();}),50,1,3);
-  line(p,filters);
-  line(p,btn("v1.3   ·   "+historyTitle(),PANEL,this::history));
-  for(int i=newOnly?10:0;i<mixIndex;i+=2){
+ boolean global;
+ int section;
+ float startX,startY;
+ View drawer;
+ boolean tracking;
+ String settingsTitle(){return t("Indstillinger","Settings","Réglages");}
+ void tileRow(LinearLayout p,int[] list){
+  for(int j=0;j<list.length;j+=3){
    LinearLayout row=box(true);
-   add(row,tile(i),154,1,5);add(row,tile(i+1),154,1,5);
+   for(int i=j;i<j+3;i++){
+    if(i>=list.length){add(row,new Space(this),126,1,4);continue;}
+    final int k=list[i];
+    LinearLayout tile=box(false);round(tile,colors[k%10],18);
+    add(tile,sticker(k),60,0,0);
+    TextView title=fit(decks.get(k).title[lang+1],17,INK);
+    title.setMaxLines(2);title.setPadding(dp(3),0,dp(3),0);
+    add(tile,title,38,0,0);
+    TextView total=label(count(k),12,INK);total.setPadding(0,0,0,0);
+    add(tile,total,21,0,0);
+    tile.setFocusable(true);press(tile);
+    tile.setOnClickListener(v->{index=k;section=0;global=false;setup();});
+    add(row,tile,126,1,4);
+   }
    add(p,row,-2,0,0);
   }
  }
- boolean newOnly;
+ void home(){
+  portrait();global=false;section=0;
+  LinearLayout p=page(0,PAPER,true),top=box(true);
+  TextView menu=btn("☰",PANEL,this::openMenu);
+  menu.setTypeface(Typeface.DEFAULT_BOLD);menu.setTextSize(22);menu.setContentDescription("Menu");
+  add(top,menu,50,1,2);
+  add(top,fit("Open Charade",32,LIME),62,4,0);
+  add(top,btn(new String[]{"DA","EN","FR"}[lang],PANEL,this::language),50,1,2);
+  line(p,top);
+  line(p,btn(t("Bland alle kategorier","Shuffle all categories","Mélanger les catégories")+"  ↝",VIOLET,()->{index=mixIndex;section=0;setup();}));
+  line(p,heading(t("Klassikere","Classics","Classiques")));
+  tileRow(p,Game.CLASSICS);
+  line(p,heading(t("Temaer","Special categories","Thèmes")));
+  tileRow(p,Game.THEMES);
+ }
+ void language(){
+  new AlertDialog.Builder(this).setItems(new String[]{"Dansk","English","Français"},(d,i)->{
+   lang=i;prefs.edit().putInt("lang",i).apply();if(global)settings();else home();
+  }).show();
+ }
+ public boolean dispatchTouchEvent(MotionEvent e){
+  int action=e.getActionMasked();
+  if(action==MotionEvent.ACTION_DOWN){
+   startX=e.getX();startY=e.getY();tracking=phase==0||phase==9;
+  }
+  if(tracking&&action==MotionEvent.ACTION_MOVE){
+   float dx=e.getX()-startX,dy=Math.abs(e.getY()-startY);
+   if(dy>dp(28)||e.getPointerCount()!=1)tracking=false;
+   else if((phase==0&&dx>dp(64))||(phase==9&&dx<-dp(64))){
+    MotionEvent cancel=MotionEvent.obtain(e);cancel.setAction(MotionEvent.ACTION_CANCEL);
+    super.dispatchTouchEvent(cancel);cancel.recycle();tracking=false;
+    if(phase==0)openMenu();else closeMenu();
+    return true;
+   }
+  }
+  return super.dispatchTouchEvent(e);
+ }
+ void closeMenu(){
+  if(phase!=9)return;
+  root.removeView(drawer);drawer=null;phase=0;
+  root.getChildAt(0).setImportantForAccessibility(View.IMPORTANT_FOR_ACCESSIBILITY_AUTO);
+ }
+ void openMenu(){
+  if(phase!=0)return;
+  phase=9;
+  root.getChildAt(0).setImportantForAccessibility(View.IMPORTANT_FOR_ACCESSIBILITY_NO_HIDE_DESCENDANTS);
+  FrameLayout shade=new FrameLayout(this);drawer=shade;
+  shade.setBackgroundColor(0x99000000);shade.setOnClickListener(v->closeMenu());
+  ScrollView scroll=new ScrollView(this);scroll.setClickable(true);scroll.setBackgroundColor(INK);
+  int width=Math.min(dp(340),root.getWidth()*85/100);
+  shade.addView(scroll,new FrameLayout.LayoutParams(width,-1,Gravity.START));
+  LinearLayout p=box(false);p.setPadding(dp(14),dp(25),dp(14),dp(14));p.setClickable(true);scroll.addView(p);
+  line(p,fit("Open Charade",30,LIME));
+  line(p,btn(t("‹  Kategorier","‹  Categories","‹  Catégories"),PANEL,this::closeMenu));
+  line(p,btn(settingsTitle(),VIOLET,()->{closeMenu();settings();}));
+  line(p,btn(historyTitle(),PANEL,()->{closeMenu();history();}));
+  line(p,label("v1.4",15,MUTED));
+  root.addView(shade);scroll.setTranslationX(-width);scroll.animate().translationX(0).setDuration(180).start();
+ }
+ void refreshOptions(){if(global)settings();else setup();}
+ void settings(){
+  global=true;
+  LinearLayout p=page(10,PAPER,true);
+  line(p,btn("‹   "+t("Tilbage","Back","Retour"),PANEL,this::home));
+  line(p,heading(settingsTitle()));
+  line(p,btn(t("Sprog","Language","Langue")+"   ·   "+new String[]{"Dansk","English","Français"}[lang],PANEL,this::language));
+  line(p,btn(sound?t("Lyd til","Sound on","Son activé"):t("Lyd fra","Sound off","Son désactivé"),sound?LIME:PANEL,()->{
+   sound=!sound;prefs.edit().putBoolean("sound",sound).apply();beep(1);settings();
+  }));
+  options(p);
+ }
+ void options(LinearLayout p){
+  line(p,heading(t("Rundetid","Round length","Durée de la manche")));
+  for(int i=0;i<6;i+=3){
+   LinearLayout times=box(true);
+   for(int j=i;j<i+3;j++){
+    int s=Game.TIMES[j];
+    add(times,btn(s+" s",seconds==s?LIME:PANEL,()->duration(s)),50,1,4);
+   }
+   add(p,times,-2,0,0);
+  }
+  boolean preset=false;
+  for(int s:Game.TIMES)if(s==seconds)preset=true;
+  line(p,btn(t("Vælg selv","Custom time","Personnaliser")+"   ·   "+Game.clock(seconds),preset?PANEL:LIME,this::custom));
+  if(gravity!=null){
+   LinearLayout modes=box(true);
+   for(int i=0;i<2;i++){
+    boolean on=i==0;
+    add(modes,btn(on?t("Kun vip","Tilt only","Inclinaison"):t("Knapper","Buttons","Boutons"),motion==on?LIME:PANEL,()->{
+     motion=on;prefs.edit().putBoolean("tiltOnly",on).apply();refreshOptions();
+    }),50,1,4);
+   }
+   add(p,modes,-2,0,0);
+  }
+  if(useTilt())line(p,btn(sensitivity()+"   "+angles(downAngle,upAngle),PANEL,this::editTilt));
+ }
+ Game.Deck chosen;
+ String[] filmGroups(){
+  return new String[]{t("Alle film","All films","Tous les films"),index==2?"Disney":"MCU",index==2?"Pixar":"Spider-Man & X-Men"};
+ }
  String historyTitle(){return t("Versionshistorik","Version history","Historique des versions");}
  void history(){
   LinearLayout p=page(6,PAPER,true);
@@ -193,12 +276,12 @@ public class Main extends Activity implements SensorEventListener {
    }
   }catch(java.io.IOException e){throw new RuntimeException(e);}
  }
- String bagKey(){return Game.bagKey(index,mixIndex);}
- Game.Deck deck(){return decks.get(index);}
- String category(){return deck().title[lang+1];}
+ String bagKey(){return Game.bagKey(index,mixIndex)+(section==0?"":"."+section);}
+ Game.Deck deck(){return chosen;}
+ String category(){return section==0?deck().title[lang+1]:filmGroups()[section];}
  boolean useTilt(){return gravity!=null&&motion;}
  void duration(int s){
-  seconds=s;prefs.edit().putInt("time",s).apply();setup();
+  seconds=s;prefs.edit().putInt("time",s).apply();refreshOptions();
  }
  void custom(){
   EditText field=new EditText(this);
@@ -223,6 +306,7 @@ public class Main extends Activity implements SensorEventListener {
  String sensitivity(){return t("Vippefølsomhed","Tilt sensitivity","Sensibilité");}
  String angles(int down,int up){return "↓ "+down+"°   ↑ "+up+"°";}
  void editTilt(){
+  draftZero=zero;
   mode=prefs.getInt("sensitivity",1);
   customDown=prefs.getInt("customDown",25);customUp=prefs.getInt("customUp",25);
   chooseMode(mode);
@@ -270,21 +354,50 @@ public class Main extends Activity implements SensorEventListener {
   }
   if(mode==3){slider(p,true);slider(p,false);}
   else line(p,label(angles(draftDown,draftUp),24,WHITE));
+  line(p,btn(t("Kalibrer nulpunkt","Calibrate neutral","Calibrer le neutre")+"   ·   "+(draftZero>0?"+":"")+draftZero+"°",PANEL,this::calibrate));
+  if(draftZero!=0)line(p,btn(t("Nulstil til lodret","Reset to vertical","Revenir à la verticale"),PANEL,()->{draftZero=0;tiltSettings();}));
   line(p,btn(t("Prøv vip","Test tilt","Tester les gestes"),VIOLET,this::trial));
   LinearLayout row=box(true);
-  add(row,btn(t("Annuller","Cancel","Annuler"),PANEL,this::setup),52,1,4);
+  add(row,btn(t("Annuller","Cancel","Annuler"),PANEL,this::refreshOptions),52,1,4);
   add(row,btn(t("Gem","Save","Enregistrer"),LIME,()->{
-   downAngle=draftDown;upAngle=draftUp;
-   prefs.edit().putInt("sensitivity",mode).putInt("down",downAngle).putInt("up",upAngle)
+   zero=draftZero;downAngle=draftDown;upAngle=draftUp;
+   prefs.edit().putInt("neutral",zero).putInt("sensitivity",mode).putInt("down",downAngle).putInt("up",upAngle)
      .putInt("customDown",customDown).putInt("customUp",customUp).apply();
-   setup();
+   refreshOptions();
   }),52,1,4);
   line(p,row);
+ }
+ int zero,draftZero;
+ Game.Calibration calibration;
+ long measureAt;
+ void calibrate(){
+  setRequestedOrientation(ActivityInfo.SCREEN_ORIENTATION_SENSOR_LANDSCAPE);
+  LinearLayout p=page(11,INK,false);
+  calibration=new Game.Calibration();
+  measureAt=now()+3000;
+  line(p,label(t("Hold mobilen mod panden i din normale stilling.","Rest the phone at your forehead in your usual position.","Tiens le téléphone contre ton front dans ta position habituelle."),18,MUTED));
+  trialStatus=fit("3",42,WHITE);add(p,trialStatus,0,1,0);
+  line(p,btn(t("Annuller","Cancel","Annuler"),PANEL,this::tiltSettings));
+  if(!sensors.registerListener(this,gravity,SensorManager.SENSOR_DELAY_GAME))
+   trialStatus.setText(t("Ingen sensor","Sensor unavailable","Capteur indisponible"));
+ }
+ void capture(float z,long ms){
+  long left=measureAt-now();
+  if(left>0){trialStatus.setText(""+((left+999)/1000));return;}
+  double angle=Game.Tilt.signed(z);
+  if(calibration.add(angle,ms)){
+   sensors.unregisterListener(this);phase=12;
+   draftZero=calibration.result();beep(1);
+   trialStatus.setTextColor(LIME);trialStatus.setText("✓  "+draftZero+"°");
+   handler.postDelayed(this::tiltSettings,1250);
+  }else{
+   trialStatus.setText(Math.abs(angle)>25?t("Hold mere lodret","Hold closer to vertical","Redresse un peu"):t("Hold stille …","Hold still …","Ne bouge plus …"));
+  }
  }
  void trial(){
   setRequestedOrientation(ActivityInfo.SCREEN_ORIENTATION_SENSOR_LANDSCAPE);
   LinearLayout p=page(8,INK,false);
-  tilt=new Game.Tilt(draftDown,draftUp);
+  tilt=new Game.Tilt(draftDown,draftUp,draftZero);
   lastTrial=-1;
   line(p,label(angles(draftDown,draftUp),21,MUTED));
   trialAngle=label("0°",34,WHITE);line(p,trialAngle);
@@ -304,39 +417,27 @@ public class Main extends Activity implements SensorEventListener {
    trialStatus.setTextColor(WHITE);
    trialStatus.setText(tilt.ready?t("Klar","Ready","Prêt"):t("Ret op","Hold upright","Redresse le téléphone"));
   }
+  z=tilt.relative(z);
   int angle=Game.Tilt.degrees(z);
   trialAngle.setText((angle==0?"":z<0?"↓ ":"↑ ")+angle+"°");
  }
  void setup(){
+  global=false;
+  chosen=Game.films(decks.get(index),index,section);
   portrait();LinearLayout p=page(1,PAPER,true);
   LinearLayout nav=box(true);
   TextView back=btn("‹",PANEL,this::home);back.setTextSize(27);
   back.setContentDescription(t("Tilbage","Back","Retour"));add(nav,back,50,1,2);
   add(nav,fit(category(),28,WHITE),56,4,0);
   add(nav,sticker(index),56,1.5f,0);line(p,nav);
-  line(p,heading(t("Rundetid","Round length","Durée de la manche")));
-  for(int i=0;i<6;i+=3){
-   LinearLayout times=box(true);
-   for(int j=i;j<i+3;j++){
-    int s=Game.TIMES[j];
-    add(times,btn(s+" s",seconds==s?LIME:PANEL,()->duration(s)),50,1,4);
-   }
-   add(p,times,-2,0,0);
+  if(index==2||index==20){
+   String[] names=filmGroups();
+   String[] choices=names.clone();
+   for(int i=0;i<3;i++)choices[i]+="   ·   "+Game.films(decks.get(index),index,i).cards.size();
+   line(p,btn(choices[section]+"   ▾",VIOLET,()->new AlertDialog.Builder(this)
+    .setTitle(decks.get(index).title[lang+1]).setItems(choices,(d,i)->{section=i;setup();}).show()));
   }
-  boolean preset=false;
-  for(int s:Game.TIMES)if(s==seconds)preset=true;
-  line(p,btn(t("Vælg selv","Custom time","Personnaliser")+"   ·   "+Game.clock(seconds),preset?PANEL:LIME,this::custom));
-  if(gravity!=null){
-   LinearLayout modes=box(true);
-   for(int i=0;i<2;i++){
-    boolean on=i==0;
-    add(modes,btn(on?t("Kun vip","Tilt only","Inclinaison"):t("Knapper","Buttons","Boutons"),motion==on?LIME:PANEL,()->{
-     motion=on;prefs.edit().putBoolean("tiltOnly",on).apply();setup();
-    }),50,1,4);
-   }
-   add(p,modes,-2,0,0);
-  }
-  if(useTilt())line(p,btn(sensitivity()+"   "+angles(downAngle,upAngle),PANEL,this::editTilt));
+  options(p);
   TextView help=label(t("Hold mobilen vandret mod panden med skærmen udad. De andre mimer eller giver ledetråde.",
    "Hold the phone sideways at your forehead, facing out. Friends mime or give clues.",
    "Tiens le téléphone à l’horizontale contre ton front, écran vers les autres. Ils miment ou donnent des indices."),16,MUTED);
@@ -352,7 +453,7 @@ public class Main extends Activity implements SensorEventListener {
  void countdown(){
   setRequestedOrientation(ActivityInfo.SCREEN_ORIENTATION_SENSOR_LANDSCAPE);
   LinearLayout p=page(2,VIOLET,false);
-  tilt=new Game.Tilt(downAngle,upAngle);
+  tilt=new Game.Tilt(downAngle,upAngle,zero);
   if(useTilt())sensors.registerListener(this,gravity,SensorManager.SENSOR_DELAY_GAME);
   line(p,label(t("Mobilen mod panden!","Phone to forehead!","Téléphone sur le front !"),24,WHITE));
   TextView number=label("3",100,LIME);add(p,number,0,1,0);
@@ -418,6 +519,7 @@ public class Main extends Activity implements SensorEventListener {
   handler.postDelayed(this::showCard,350);
  }
  public void onSensorChanged(SensorEvent event){
+  if(phase==11){capture(event.values[2],event.timestamp/1000000);return;}
   if(phase==8){trialSample(event.values[2],event.timestamp/1000000);return;}
   if(phase==2||phase==3){
    int v=tilt.sample(event.values[2],event.timestamp/1000000);
@@ -458,11 +560,11 @@ public class Main extends Activity implements SensorEventListener {
   }
  }
  public void onBackPressed(){
-  if(phase==0)super.onBackPressed();
+  if(phase==9)closeMenu();else if(phase==0)super.onBackPressed();
   else if(phase==2||phase==3)pause();
-  else if(phase==8)tiltSettings();else if(phase==7)setup();else if(phase==4)countdown();else home();
+  else if(phase==8||phase==11||phase==12)tiltSettings();else if(phase==7)refreshOptions();else if(phase==4)countdown();else home();
  }
- protected void onPause(){if(phase==2||phase==3)pause();else if(phase==8)tiltSettings();super.onPause();}
+ protected void onPause(){if(phase==2||phase==3)pause();else if(phase==8||phase==11||phase==12)tiltSettings();super.onPause();}
  protected void onActivityResult(int request,int result,Intent data){
   super.onActivityResult(request,result,data);
   if(request==81&&getPackageManager().canRequestPackageInstalls()&&ApkProvider.file(this).isFile())Updates.install(this);
@@ -472,6 +574,9 @@ public class Main extends Activity implements SensorEventListener {
   if(tone!=null)tone.release();super.onDestroy();
  }
 }
+
+
+
 
 
 

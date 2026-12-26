@@ -32,6 +32,7 @@ const pics=[
  path('M52 72L41 58Q31 39 48 34Q47 15 66 18Q80 2 94 18Q113 15 112 34Q129 39 119 58L108 72Z','#ffaadd')+path('M48 34L68 66M66 18L76 65M94 18L84 65M112 34L92 66')+dot(80,63,20,w,3)+face(80,60),
  path('M114 51C80 45 110 86 74 82C18 76 35 6 84 11Q130 12 114 51Z',w)+dot(58,37,8,r,2)+dot(80,25,8,y,2)+dot(101,35,7,b,2)+dot(57,60,8,g,2)+dot(78,56,6,ink),
  dot(80,47,36,y,3)+dot(64,39,12,w,2)+dot(66,41,5)+dot(95,35,9,w,2)+dot(93,33,4)+path('M60 56Q81 64 102 49Q100 74 81 72Q69 69 60 56Z',ink)+path('M77 62L95 58Q104 81 91 83Q79 85 77 62Z',r,2),
+ dot(59,34,14,y,3)+dot(74,23,14,w,3)+dot(92,23,12,y,3)+dot(103,36,13,w,3)+dot(79,35,13,y,2)+path('M44 38H116L104 81H56Z',r)+path('M57 39L65 80H74L71 39ZM89 39L86 80H95L103 39Z',w,1)+face(80,54),
  rot(-17,rect(34,17,60,62,12,r)+face(58,41))+rot(14,rect(66,13,62,64,12,g)+face(98,42))
 ];
 async function draw(){
@@ -42,7 +43,8 @@ async function draw(){
   require('fs').writeFileSync('assets/art'+i+'.png',input);
   parts.push({input:await sharp(input).resize(160).png().toBuffer(),left:i%3*160,top:Math.floor(i/3)*94});
  }
- await sharp({create:{width:480,height:658,channels:3,background:'#b6a2ff'}}).composite(parts).png().toFile('out/art.png');
+ await sharp({create:{width:480,height:752,channels:3,background:'#b6a2ff'}}).composite(parts).png().toFile('out/art.png');
 }
 draw();
+
 

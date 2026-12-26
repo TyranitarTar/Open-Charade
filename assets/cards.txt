@@ -29,6 +29,51 @@ Frø|Frog|Grenouille
 Påfugl|Peacock|Paon
 Snegl|Snail|Escargot
 Krabbe|Crab|Crabe
+Ugle|Owl|Hibou
+Mus|Mouse|Souris
+Rotte|Rat|Rat
+Ræv|Fox|Renard
+Ulv|Wolf|Loup
+Bjørn|Bear|Ours
+Panda|Panda|Panda
+Koala|Koala|Koala
+Zebra|Zebra|Zèbre
+Næsehorn|Rhino|Rhinocéros
+Flodhest|Hippo|Hippopotame
+Kamel|Camel|Chameau
+Æsel|Donkey|Âne
+Ged|Goat|Chèvre
+Får|Sheep|Mouton
+And|Duck|Canard
+Gås|Goose|Oie
+Svane|Swan|Cygne
+Kalkun|Turkey|Dindon
+Høne|Hen|Poule
+Ørn|Eagle|Aigle
+Struds|Ostrich|Autruche
+Due|Pigeon|Pigeon
+Krage|Crow|Corbeau
+Spætte|Woodpecker|Pic
+Egern|Squirrel|Écureuil
+Pindsvin|Hedgehog|Hérisson
+Muldvarp|Mole|Taupe
+Bæver|Beaver|Castor
+Dovendyr|Sloth|Paresseux
+Hamster|Hamster|Hamster
+Marsvin|Guinea pig|Cochon d’Inde
+Rensdyr|Reindeer|Renne
+Elg|Moose|Élan
+Lama|Llama|Lama
+Edderkop|Spider|Araignée
+Myre|Ant|Fourmi
+Myg|Mosquito|Moustique
+Mariehøne|Ladybug|Coccinelle
+Græshoppe|Grasshopper|Sauterelle
+Regnorm|Earthworm|Ver de terre
+Øgle|Lizard|Lézard
+Kamæleon|Chameleon|Caméléon
+Gepard|Cheetah|Guépard
+Vaskebjørn|Raccoon|Raton laveur
 
 🍕|Mad og drikke|Food & drink|À table
 Pizza|Pizza|Pizza
@@ -61,6 +106,51 @@ Agurk|Cucumber|Concombre
 Ost|Cheese|Fromage
 Lakrids|Liquorice|Réglisse
 Jordbær|Strawberry|Fraise
+Æble|Apple|Pomme
+Pære|Pear|Poire
+Appelsin|Orange|Orange
+Ananas|Pineapple|Ananas
+Vindruer|Grapes|Raisins
+Kirsebær|Cherries|Cerises
+Mango|Mango|Mangue
+Avocado|Avocado|Avocat mûr
+Tomat|Tomato|Tomate
+Broccoli|Broccoli|Brocoli
+Kartoffel|Potato|Pomme de terre
+Hvidløg|Garlic|Ail
+Ærter|Peas|Petits pois
+Oliven|Olives|Olives
+Peberfrugt|Bell pepper|Poivron
+Bacon|Bacon|Bacon
+Frikadeller|Meatballs|Boulettes de viande
+Pølse|Sausage|Saucisse
+Bøf|Steak|Steak
+Kyllingelår|Chicken drumstick|Pilon de poulet
+Lasagne|Lasagna|Lasagnes
+Taco|Taco|Taco
+Burrito|Burrito|Burrito
+Sandwich|Sandwich|Sandwich
+Salat|Salad|Salade
+Ris|Rice|Riz
+Nudler|Noodles|Nouilles
+Flute|Baguette|Baguette
+Smør|Butter|Beurre
+Marmelade|Jam|Confiture
+Yoghurt|Yogurt|Yaourt
+Havregrød|Oatmeal|Porridge
+Vaffel|Waffle|Gaufre
+Donut|Doughnut|Beignet
+Småkage|Cookie|Biscuit
+Slikkepind|Lollipop|Sucette
+Candyfloss|Cotton candy|Barbe à papa
+Skumfidus|Marshmallow|Guimauve
+Chips|Potato chips|Chips
+Peanuts|Peanuts|Cacahuètes
+Mælk|Milk|Lait
+Te|Tea|Thé
+Varm kakao|Hot chocolate|Chocolat chaud
+Limonade|Lemonade|Citronnade
+Appelsinjuice|Orange juice|Jus d’orange
 
 🏰|Disney-film|Disney films|Films Disney
 Løvernes konge|The Lion King|Le Roi Lion
@@ -93,6 +183,36 @@ Klokkeren fra Notre Dame|The Hunchback of Notre Dame|Le Bossu de Notre-Dame
 Alice i Eventyrland|Alice in Wonderland|Alice au pays des merveilles
 Lady og Vagabonden|Lady and the Tramp|La Belle et le Clochard
 To på flugt|Tangled|Raiponce
+Snehvide og de syv små dværge|Snow White and the Seven Dwarfs|Blanche-Neige et les Sept Nains
+101 dalmatinere|101 Dalmatians|Les 101 Dalmatiens
+Aristocats|The Aristocats|Les Aristochats
+Herkules|Hercules|Hercule
+Pocahontas|Pocahontas|Pocahontas
+Prinsessen og frøen|The Princess and the Frog|La Princesse et la Grenouille
+Zootropolis|Zootopia|Zootopie
+Frost 2|Frozen II|La Reine des neiges 2
+Vaiana 2|Moana 2|Vaiana 2
+Modig|Brave|Rebelle
+Monsters, Inc.|Monsters, Inc.|Monstres et Cie
+Monsters University|Monsters University|Monstres Academy
+Find Dory|Finding Dory|Le Monde de Dory
+WALL-E|WALL-E|WALL-E
+Luca|Luca|Luca
+Sjæl|Soul|Soul
+Elementært|Elemental|Élémentaire
+Rød|Turning Red|Alerte rouge
+Inderst inde 2|Inside Out 2|Vice-versa 2
+Græs-rødderne|A Bug’s Life|1001 Pattes
+Mary Poppins|Mary Poppins|Mary Poppins
+Fantasia|Fantasia|Fantasia
+Bolt|Bolt|Volt, star malgré lui
+Vilde Rolf|Wreck-It Ralph|Les Mondes de Ralph
+Big Hero 6|Big Hero 6|Les Nouveaux Héros
+Vilde Rolf smadrer internettet|Ralph Breaks the Internet|Ralph 2.0
+Ønsket|Wish|Wish, Asha et la bonne étoile
+Raya og den sidste drage|Raya and the Last Dragon|Raya et le Dernier Dragon
+Den gode dinosaur|The Good Dinosaur|Le Voyage d’Arlo
+Junglebogen 2|The Jungle Book 2|Le Livre de la jungle 2
 
 ⚽|Sport|Sports|Sports
 Fodbold|Football|Football
@@ -125,6 +245,51 @@ Maraton|Marathon|Marathon
 Brydning|Wrestling|Lutte
 Snowboard|Snowboarding|Snowboard
 Stangspring|Pole vault|Saut à la perche
+Rugby|Rugby|Rugby
+Amerikansk fodbold|American football|Football américain
+Cricket|Cricket|Cricket
+Padel|Padel|Padel
+Squash|Squash|Squash
+Minigolf|Mini golf|Minigolf
+Dart|Darts|Fléchettes
+Billard|Billiards|Billard
+Petanque|Boules|Pétanque
+Curling|Curling|Curling
+Gymnastik|Gymnastics|Gymnastique
+Trampolin|Trampolining|Trampoline
+Højdespring|High jump|Saut en hauteur
+Hækkeløb|Hurdles|Course de haies
+Stafet|Relay race|Course de relais
+Kuglestød|Shot put|Lancer du poids
+Diskoskast|Discus throw|Lancer du disque
+Sprint|Sprinting|Sprint
+Triatlon|Triathlon|Triathlon
+Kapgang|Race walking|Marche athlétique
+Vandpolo|Water polo|Water-polo
+Udspring|Diving|Plongeon
+Synkronsvømning|Artistic swimming|Natation artistique
+Vandski|Water skiing|Ski nautique
+Windsurfing|Windsurfing|Planche à voile
+Sejlsport|Sailing|Voile
+Kajakroning|Kayaking|Kayak
+Faldskærmsudspring|Skydiving|Parachutisme
+Skihop|Ski jumping|Saut à ski
+Langrend|Cross-country skiing|Ski de fond
+Judo|Judo|Judo
+Kickboxing|Kickboxing|Kick-boxing
+Sumobrydning|Sumo wrestling|Sumo
+Taekwondo|Taekwondo|Taekwondo
+Formel 1|Formula One|Formule 1
+Straffespark|Penalty kick|Tir au but
+Målmand|Goalkeeper|Gardien de but
+Rødt kort|Red card|Carton rouge
+Hjørnespark|Corner kick|Corner
+Saksespark|Bicycle kick|Retourné acrobatique
+Slam dunk|Slam dunk|Dunk
+Guldmedalje|Gold medal|Médaille d’or
+Sejrsskammel|Podium|Podium
+Startskud|Starting gun|Pistolet de départ
+Målstreg|Finish line|Ligne d’arrivée
 
 🧑‍🍳|Job|Jobs|Métiers
 Kok|Chef|Chef de cuisine
@@ -157,6 +322,51 @@ Sanger|Singer|Chanteur
 Tømrer|Carpenter|Charpentier
 Bibliotekar|Librarian|Bibliothécaire
 Detektiv|Detective|Détective
+Elektriker|Electrician|Électricien
+Blikkenslager|Plumber|Plombier
+Tagdækker|Roofer|Couvreur
+Svejser|Welder|Soudeur
+Skorstensfejer|Chimney sweep|Ramoneur
+Skrædder|Tailor|Tailleur
+Skomager|Shoemaker|Cordonnier
+Slagter|Butcher|Boucher
+Barista|Barista|Barista
+Bartender|Bartender|Barman
+Kassemedarbejder|Cashier|Caissier
+Butiksassistent|Shop assistant|Vendeur
+Blomsterhandler|Florist|Fleuriste
+Rengøringsassistent|Cleaner|Agent de nettoyage
+Skraldemand|Garbage collector|Éboueur
+Advokat|Lawyer|Avocat
+Direktør|CEO|Directeur général
+Sekretær|Secretary|Secrétaire
+Receptionist|Receptionist|Réceptionniste
+Ejendomsmægler|Real estate agent|Agent immobilier
+Arkitekt|Architect|Architecte
+Ingeniør|Engineer|Ingénieur
+Programmør|Programmer|Programmeur
+Forsker|Scientist|Scientifique
+Opfinder|Inventor|Inventeur
+Forfatter|Author|Écrivain
+Journalist|Journalist|Journaliste
+Nyhedsvært|News anchor|Présentateur du journal
+Filminstruktør|Film director|Réalisateur
+Model|Fashion model|Mannequin
+Komiker|Comedian|Humoriste
+Klovn|Clown|Clown
+Danser|Dancer|Danseur
+Musiker|Musician|Musicien
+Fodboldtræner|Football coach|Entraîneur de foot
+Kirurg|Surgeon|Chirurgien
+Jordemoder|Midwife|Sage-femme
+Apoteker|Pharmacist|Pharmacien
+Fysioterapeut|Physiotherapist|Kinésithérapeute
+Psykolog|Psychologist|Psychologue
+Soldat|Soldier|Soldat
+Sømand|Sailor|Marin
+Kaptajn|Ship captain|Capitaine de navire
+Stewardesse|Flight attendant|Personnel de cabine
+Taxachauffør|Taxi driver|Chauffeur de taxi
 
 🎭|Gør det!|Act it out!|Mime-le !
 Børste tænder|Brush your teeth|Se brosser les dents
@@ -189,6 +399,51 @@ Vaske op|Wash dishes|Faire la vaisselle
 Lægge makeup|Put on makeup|Se maquiller
 Rutsje|Go down a slide|Faire du toboggan
 Gå som en robot|Walk like a robot|Marcher comme un robot
+Gabe|Yawn|Bâiller
+Hoste|Cough|Tousser
+Fløjte en melodi|Whistle a tune|Siffler un air
+Vinke|Wave|Faire coucou
+Blinke med ét øje|Wink|Faire un clin d’œil
+Klappe i hænderne|Clap your hands|Applaudir
+Knipse|Snap your fingers|Claquer des doigts
+Trække på skuldrene|Shrug|Hausser les épaules
+Række tunge|Stick out your tongue|Tirer la langue
+Krydse fingre|Cross your fingers|Croiser les doigts
+Gå på tæer|Walk on tiptoe|Marcher sur la pointe des pieds
+Kravle|Crawl|Marcher à quatre pattes
+Hoppe på ét ben|Hop on one foot|Sauter à cloche-pied
+Hoppe i hinkerude|Play hopscotch|Jouer à la marelle
+Slå en kolbøtte|Do a somersault|Faire une roulade
+Køre i elevator|Ride an elevator|Prendre l’ascenseur
+Åbne en flaske|Open a bottle|Ouvrir une bouteille
+Tage et brusebad|Take a shower|Prendre une douche
+Barbere sig|Shave|Se raser
+Klippe negle|Cut your nails|Se couper les ongles
+Rede seng|Make the bed|Faire son lit
+Stryge tøj|Iron clothes|Repasser du linge
+Hænge vasketøj op|Hang laundry|Étendre le linge
+Folde et lagen|Fold a sheet|Plier un drap
+Pudse sko|Polish shoes|Cirer des chaussures
+Låse en dør|Lock a door|Fermer à clé
+Skifte en pære|Change a light bulb|Changer une ampoule
+Slå et søm i|Hammer a nail|Planter un clou
+Bore et hul|Drill a hole|Percer un trou
+Save en gren over|Saw off a branch|Scier une branche
+Skovle sne|Shovel snow|Pelleter de la neige
+Rive blade sammen|Rake leaves|Ratisser les feuilles
+Vande planter|Water plants|Arroser les plantes
+Vaske bilen|Wash the car|Laver la voiture
+Pumpe et dæk op|Inflate a tire|Gonfler un pneu
+Smutte sten|Skip stones|Faire des ricochets
+Puste lys ud|Blow out candles|Souffler les bougies
+Ælte dej|Knead dough|Pétrir la pâte
+Skære løg|Chop onions|Couper des oignons
+Piske fløde|Whip cream|Fouetter de la crème
+Vugge en baby|Rock a baby|Bercer un bébé
+Skændes|Argue|Se disputer
+Give et kram|Give a hug|Faire un câlin
+Sende et luftkys|Blow a kiss|Envoyer un bisou
+Falde i søvn|Fall asleep|S’endormir
 
 🚀|På farten|Transport|Transports
 Bil|Car|Voiture
@@ -221,6 +476,51 @@ Metro|Subway|Métro
 Svævebane|Cable car|Téléphérique
 Enhjulet cykel|Unicycle|Monocycle
 Vandscooter|Jet ski|Jet-ski
+Sporvogn|Tram|Tramway
+Lyntog|High-speed train|Train à grande vitesse
+Damplokomotiv|Steam engine|Locomotive à vapeur
+Godstog|Freight train|Train de marchandises
+Nattog|Night train|Train de nuit
+Dobbeltdækkerbus|Double-decker bus|Bus à impériale
+Skolebus|School bus|Bus scolaire
+Minibus|Minibus|Minibus
+Varevogn|Delivery van|Camionnette
+Campingvogn|Caravan|Caravane
+Autocamper|Motorhome|Camping-car
+Flyttebil|Moving truck|Camion de déménagement
+Skraldebil|Garbage truck|Camion-poubelle
+Isbil|Ice cream truck|Camion de glaces
+Politibil|Police car|Voiture de police
+Racerbil|Race car|Voiture de course
+Limousine|Limousine|Limousine
+Cabriolet|Convertible|Cabriolet
+Elbil|Electric car|Voiture électrique
+Go-kart|Go-kart|Kart
+Knallert|Moped|Cyclomoteur
+Tandem|Tandem bike|Vélo tandem
+Ladcykel|Cargo bike|Vélo cargo
+Trehjulet cykel|Tricycle|Tricycle
+Mountainbike|Mountain bike|VTT
+Bulldozer|Bulldozer|Bulldozer
+Gaffeltruck|Forklift|Chariot élévateur
+Kranvogn|Mobile crane|Camion-grue
+Damptromle|Steamroller|Rouleau compresseur
+Sneplov|Snowplow|Chasse-neige
+Hundeslæde|Dog sled|Traîneau à chiens
+Snescooter|Snowmobile|Motoneige
+Skilift|Ski lift|Remontée mécanique
+Rulletrappe|Escalator|Escalator
+Elevator|Elevator|Ascenseur
+Krydstogtskib|Cruise ship|Paquebot
+Piratsskib|Pirate ship|Bateau pirate
+Speedbåd|Speedboat|Hors-bord
+Tømmerflåde|Raft|Radeau
+Gondol|Gondola|Gondole
+Luftskib|Airship|Dirigeable
+Svævefly|Glider|Planeur
+Vandflyver|Seaplane|Hydravion
+Jagerfly|Fighter jet|Avion de chasse
+Faldskærm|Parachute|Parachute
 
 🎸|Musik|Music|Musique
 Guitar|Guitar|Guitare
@@ -253,6 +553,51 @@ Cello|Cello|Violoncelle
 Breakdance|Breakdancing|Breakdance
 Tango|Tango|Tango
 Musikfestival|Music festival|Festival de musique
+Elguitar|Electric guitar|Guitare électrique
+Basguitar|Bass guitar|Guitare basse
+Ukulele|Ukulele|Ukulélé
+Kontrabas|Double bass|Contrebasse
+Flygel|Grand piano|Piano à queue
+Orgel|Organ|Orgue
+Keyboard|Musical keyboard|Clavier musical
+Synthesizer|Synthesizer|Synthétiseur
+Xylofon|Xylophone|Xylophone
+Klokke|Bell|Cloche
+Bækkener|Cymbals|Cymbales
+Bongotrommer|Bongos|Bongos
+Maracas|Maracas|Maracas
+Trommestikker|Drumsticks|Baguettes de batterie
+Kastagnetter|Castanets|Castagnettes
+Klarinet|Clarinet|Clarinette
+Blokfløjte|Recorder|Flûte à bec
+Basun|Trombone|Trombone
+Tuba|Brass tuba|Tuba de fanfare
+Jagthorn|Hunting horn|Cor de chasse
+Orkester|Orchestra|Orchestre
+Rockband|Rock band|Groupe de rock
+Marchorkester|Marching band|Fanfare
+Boyband|Boy band|Boys band
+Gademusikant|Street musician|Musicien de rue
+Jazz|Jazz|Jazz
+Hiphop|Hip-hop|Hip-hop
+Rap|Rap|Rap
+Reggae|Reggae|Reggae
+Country|Country music|Musique country
+Heavy metal|Heavy metal|Heavy metal
+Klassisk musik|Classical music|Musique classique
+Popmusik|Pop music|Pop
+Musical|Musical|Comédie musicale
+Vals|Waltz|Valse
+Salsa|Salsa|Salsa
+Stepdans|Tap dancing|Claquettes
+Limbo|Limbo dance|Limbo
+Mavedans|Belly dancing|Danse orientale
+Moonwalk|Moonwalk|Moonwalk
+Pladespiller|Record player|Platine vinyle
+Højttaler|Speaker|Enceinte
+Node|Musical note|Note de musique
+Guitarsolo|Guitar solo|Solo de guitare
+Stående bifald|Standing ovation|Ovation debout
 
 🏖️|Steder|Places|Lieux
 Strand|Beach|Plage
@@ -285,6 +630,51 @@ Stadion|Stadium|Stade
 Togstation|Train station|Gare
 Vulkan|Volcano|Volcan
 Nordpolen|North Pole|Pôle Nord
+Park|Park|Parc
+Torv|Town square|Place publique
+Havn|Harbor|Port
+Fyrtårn|Lighthouse|Phare
+Bro|Bridge|Pont
+Tunnel|Tunnel|Tunnel
+Motorvej|Highway|Autoroute
+Parkeringsplads|Parking lot|Parking
+Tankstation|Gas station|Station-service
+Busstoppested|Bus stop|Arrêt de bus
+Brandstation|Fire station|Caserne de pompiers
+Politistation|Police station|Commissariat
+Posthus|Post office|Bureau de poste
+Bank|Bank|Banque
+Rådhus|City hall|Mairie
+Kirke|Church|Église
+Kirkegård|Cemetery|Cimetière
+Teater|Theater|Théâtre
+Operahus|Opera house|Opéra de la ville
+Koncertsal|Concert hall|Salle de concert
+Akvarium|Aquarium|Aquarium
+Vandland|Water park|Parc aquatique
+Skøjtebane|Ice rink|Patinoire
+Fitnesscenter|Gym|Salle de sport
+Bowlinghal|Bowling alley|Salle de bowling
+Indkøbscenter|Shopping mall|Centre commercial
+Marked|Market|Marché
+Apotek|Pharmacy|Pharmacie
+Frisørsalon|Hair salon|Salon de coiffure
+Café|Café|Café-restaurant
+Pizzeria|Pizzeria|Pizzeria
+Isbar|Ice cream parlor|Boutique de glaces
+Kantine|Cafeteria|Cantine
+Kontor|Office|Bureau
+Fabrik|Factory|Usine
+Børnehave|Kindergarten|École maternelle
+Universitet|University|Université
+Klasseværelse|Classroom|Salle de classe
+Laboratorium|Laboratory|Laboratoire
+Garage|Garage|Garage
+Kælder|Basement|Cave
+Loftsrum|Attic|Grenier
+Træhytte|Treehouse|Cabane dans un arbre
+Øde ø|Desert island|Île déserte
+Skyskraber|Skyscraper|Gratte-ciel
 
 💡|Hverdagsting|Everyday objects|Objets du quotidien
 Paraply|Umbrella|Parapluie
@@ -317,6 +707,51 @@ Vaskemaskine|Washing machine|Machine à laver
 Tastatur|Keyboard|Clavier
 Flaske|Bottle|Bouteille
 Sok|Sock|Chaussette
+Blyant|Pencil|Crayon
+Kuglepen|Pen|Stylo
+Viskelæder|Eraser|Gomme
+Lineal|Ruler|Règle
+Limstift|Glue stick|Bâton de colle
+Tape|Sticky tape|Ruban adhésif
+Papirclips|Paper clip|Trombone à papier
+Hæftemaskine|Stapler|Agrafeuse
+Notesbog|Notebook|Carnet
+Konvolut|Envelope|Enveloppe
+Avis|Newspaper|Journal
+Kalender|Calendar|Calendrier
+Lommeregner|Calculator|Calculatrice
+Printer|Printer|Imprimante
+Computermus|Computer mouse|Souris d’ordinateur
+Bærbar computer|Laptop|Ordinateur portable
+Fjernsyn|Television|Télévision
+Oplader|Charger|Chargeur
+Stikkontakt|Power outlet|Prise de courant
+Ventilator|Fan|Ventilateur
+Sofa|Sofa|Canapé
+Seng|Bed|Lit
+Dyne|Duvet|Couette
+Tæppe|Rug|Tapis
+Gardin|Curtain|Rideau
+Dørmåtte|Doormat|Paillasson
+Bøjle|Clothes hanger|Cintre
+Dørklokke|Doorbell|Sonnette
+Hængelås|Padlock|Cadenas
+Pung|Wallet|Portefeuille
+Indkøbsvogn|Shopping cart|Chariot de courses
+Skraldespand|Trash can|Poubelle
+Spand|Bucket|Seau
+Moppe|Mop|Serpillière
+Opvaskebørste|Dish brush|Brosse à vaisselle
+Elkedel|Kettle|Bouilloire
+Mikroovn|Microwave|Micro-ondes
+Blender|Blender|Mixeur
+Dåseåbner|Can opener|Ouvre-boîte
+Proptrækker|Corkscrew|Tire-bouchon
+Kagerulle|Rolling pin|Rouleau à pâtisserie
+Skærebræt|Cutting board|Planche à découper
+Dørslag|Colander|Passoire
+Tekande|Teapot|Théière
+Krus|Mug|Tasse
 
 🌍|Lande|Countries|Pays
 Danmark|Denmark|Danemark
@@ -349,6 +784,51 @@ USA|United States|États-Unis
 Mexico|Mexico|Mexique
 Brasilien|Brazil|Brésil
 Argentina|Argentina|Argentine
+Belgien|Belgium|Belgique
+Luxembourg|Luxembourg|Luxembourg
+Tjekkiet|Czechia|Tchéquie
+Ungarn|Hungary|Hongrie
+Kroatien|Croatia|Croatie
+Rumænien|Romania|Roumanie
+Bulgarien|Bulgaria|Bulgarie
+Serbien|Serbia|Serbie
+Slovakiet|Slovakia|Slovaquie
+Slovenien|Slovenia|Slovénie
+Estland|Estonia|Estonie
+Letland|Latvia|Lettonie
+Litauen|Lithuania|Lituanie
+Ukraine|Ukraine|Ukraine
+Rusland|Russia|Russie
+Tyrkiet|Türkiye|Turquie
+Cypern|Cyprus|Chypre
+Malta|Malta|Malte
+Monaco|Monaco|Monaco
+Vatikanstaten|Vatican City|Vatican
+Marokko|Morocco|Maroc
+Tunesien|Tunisia|Tunisie
+Algeriet|Algeria|Algérie
+Nigeria|Nigeria|Nigeria
+Ghana|Ghana|Ghana
+Etiopien|Ethiopia|Éthiopie
+Madagaskar|Madagascar|Madagascar
+Tanzania|Tanzania|Tanzanie
+New Zealand|New Zealand|Nouvelle-Zélande
+Indonesien|Indonesia|Indonésie
+Filippinerne|Philippines|Philippines
+Sydkorea|South Korea|Corée du Sud
+Vietnam|Vietnam|Viêt Nam
+Singapore|Singapore|Singapour
+Nepal|Nepal|Népal
+Pakistan|Pakistan|Pakistan
+Saudi-Arabien|Saudi Arabia|Arabie saoudite
+Iran|Iran|Iran
+Israel|Israel|Israël
+Jamaica|Jamaica|Jamaïque
+Cuba|Cuba|Cuba
+Chile|Chile|Chili
+Peru|Peru|Pérou
+Colombia|Colombia|Colombie
+Costa Rica|Costa Rica|Costa Rica
 
 👕|Tøj og tilbehør|What to wear|Vêtements
 T-shirt|T-shirt|T-shirt
@@ -381,6 +861,51 @@ Armbåndsur|Wristwatch|Montre
 Øreringe|Earrings|Boucles d’oreilles
 Halskæde|Necklace|Collier
 Solbriller|Sunglasses|Lunettes de soleil
+Bukser|Pants|Pantalon
+Leggings|Leggings|Legging
+Joggingbukser|Sweatpants|Pantalon de jogging
+Overalls|Overalls|Salopette
+Smoking|Tuxedo|Smoking
+Vest|Vest|Gilet
+Blazer|Blazer|Blazer
+Læderjakke|Leather jacket|Blouson en cuir
+Dunjakke|Puffer jacket|Doudoune
+Poncho|Poncho|Poncho
+Cardigan|Cardigan|Cardigan
+Bluse|Blouse|Chemisier
+Undertrøje|Undershirt|Maillot de corps
+Underbukser|Underpants|Slip
+Strømpebukser|Tights|Collants
+Badeshorts|Swim trunks|Short de bain
+Bikini|Bikini|Bikini
+Våddragt|Wetsuit|Combinaison de plongée
+Forklæde|Apron|Tablier
+Uniform|Uniform|Uniforme
+Brudekjole|Wedding dress|Robe de mariée
+Slør|Veil|Voile de mariée
+Balletskørt|Tutu|Tutu
+Kappe|Cape|Cape
+Natkjole|Nightgown|Chemise de nuit
+Kondisko|Sneakers|Baskets
+Klipklapper|Flip-flops|Tongs
+Træsko|Clogs|Sabots
+Cowboystøvler|Cowboy boots|Bottes de cowboy
+Skistøvler|Ski boots|Chaussures de ski
+Cowboyhat|Cowboy hat|Chapeau de cowboy
+Høj hat|Top hat|Haut-de-forme
+Baret|Beret|Béret
+Cykelhjelm|Bike helmet|Casque de vélo
+Ørevarmere|Earmuffs|Cache-oreilles
+Handsker|Gloves|Gants
+Seler|Suspenders|Bretelles
+Håndtaske|Handbag|Sac à main
+Bæltetaske|Waist bag|Sac banane
+Armbånd|Bracelet|Bracelet
+Hårbøjle|Headband|Serre-tête
+Hårspænde|Hair clip|Barrette
+Paryk|Wig|Perruque
+Kontaktlinser|Contact lenses|Lentilles de contact
+Lynlås|Zipper|Fermeture éclair
 
 😄|Følelser|Feelings|Émotions
 Glad|Happy|Joyeux
@@ -405,7 +930,7 @@ Ensom|Lonely|Seul
 Taknemmelig|Grateful|Reconnaissant
 Mistænksom|Suspicious|Méfiant
 Frustreret|Frustrated|Frustré
-Modig|Brave|Courageux
+Frygtløs|Fearless|Intrépide
 Rørt|Moved|Ému
 Hjemve|Homesick|Le mal du pays
 Keder sig|Bored|Ennuyé
@@ -413,6 +938,51 @@ Søvnig|Sleepy|Somnolent
 Afslappet|Relaxed|Détendu
 Frastødt|Disgusted|Dégoûté
 Selvsikker|Confident|Sûr de soi
+Rasende|Furious|Furieux
+Irriteret|Annoyed|Agacé
+Fornærmet|Offended|Vexé
+Bitter|Bitter|Aigri
+Skamfuld|Ashamed|Honteux
+Skyldfølelse|Guilt|Culpabilité
+Hjertesorg|Heartbreak|Chagrin d’amour
+Savn|Missing someone|Quelqu’un te manque
+Medfølelse|Compassion|Compassion
+Sorg|Grief|Deuil
+Panik|Panic|Panique
+Chokeret|Shocked|Choqué
+Skrækslagen|Terrified|Terrifié
+Usikker|Unsure|Incertain
+Forlegen over et kompliment|Blushing at a compliment|Rougir après un compliment
+Håbefuld|Hopeful|Plein d’espoir
+Optimistisk|Optimistic|Optimiste
+Pessimistisk|Pessimistic|Pessimiste
+Beslutsom|Determined|Déterminé
+Inspireret|Inspired|Inspiré
+Imponeret|Impressed|Impressionné
+Fascineret|Fascinated|Fasciné
+Lykkelig|Overjoyed|Fou de joie
+Tilfreds|Satisfied|Satisfait
+Fredfyldt|At peace|Serein
+Sulten|Hungry|Affamé
+Tørstig|Thirsty|Assoiffé
+Mæt|Full after a meal|Rassasié
+Udmattet|Exhausted|Épuisé
+Svimmel|Dizzy|Étourdi
+Søsyg|Seasick|Avoir le mal de mer
+Køresyg|Carsick|Malade en voiture
+Kvalme|Nauseous|Nauséeux
+Højdeskræk|Fear of heights|Vertige
+Sceneskræk|Stage fright|Trac
+Kuldegysninger|Chills|Frissons
+Sommerfugle i maven|Butterflies in your stomach|Papillons dans le ventre
+Få grineflip|Get the giggles|Avoir un fou rire
+Være på grådens rand|On the verge of tears|Au bord des larmes
+Føle sig udenfor|Feeling left out|Se sentir exclu
+Overvældet|Overwhelmed|Submergé
+Utrolig heldig|Feeling lucky|Se sentir chanceux
+Føle sig snydt|Feeling cheated|Se sentir dupé
+Være i tvivl|In doubt|Dans le doute
+Blive forskrækket|Startled|Surpris par un bruit
 
 🌈|Natur og vejr|Nature & weather|Nature et météo
 Regnbue|Rainbow|Arc-en-ciel
@@ -445,6 +1015,51 @@ Svamp|Mushroom|Champignon
 Bregne|Fern|Fougère
 Edderkoppespind|Spiderweb|Toile d’araignée
 Vandpyt|Puddle|Flaque d’eau
+Solopgang|Sunrise|Lever du soleil
+Solskin|Sunshine|Soleil radieux
+Hedebølge|Heat wave|Canicule
+Tørke|Drought|Sécheresse
+Oversvømmelse|Flood|Inondation
+Orkan|Hurricane|Ouragan
+Vindstød|Gust of wind|Rafale de vent
+Brise|Breeze|Brise
+Regnvejr|Rain|Pluie
+Skybrud|Downpour|Averse torrentielle
+Dug|Dew|Rosée
+Rimfrost|Frost|Givre
+Istap|Icicle|Stalactite de glace
+Snebold|Snowball|Boule de neige
+Snedrive|Snowdrift|Congère
+Forår|Spring|Printemps
+Sommer|Summer|Été
+Efterår|Autumn|Automne
+Vinter|Winter|Hiver
+Midnatssol|Midnight sun|Soleil de minuit
+Dal|Valley|Vallée
+Bakke|Hill|Colline
+Klippe|Cliff|Falaise
+Vandløb|Stream|Ruisseau
+Sump|Swamp|Marécage
+Oase|Oasis|Oasis
+Sandklit|Sand dune|Dune de sable
+Varm kilde|Hot spring|Source chaude
+Gejser|Geyser|Geyser
+Lava|Lava|Lave
+Sten|Rock|Pierre
+Krystal|Crystal|Cristal
+Fossil|Fossil|Fossile
+Mos|Moss|Mousse
+Græs|Grass|Herbe
+Rose|Rose|Rose
+Tulipan|Tulip|Tulipe
+Åkande|Water lily|Nénuphar
+Bambus|Bamboo|Bambou
+Palmetræ|Palm tree|Palmier
+Kogle|Pine cone|Pomme de pin
+Agern|Acorn|Gland
+Træstub|Tree stump|Souche
+Fuglerede|Bird nest|Nid d’oiseau
+Bikube|Beehive|Ruche
 
 🪄|Eventyr og magi|Fairy tales|Contes et magie
 Drage|Dragon|Dragon
@@ -477,6 +1092,51 @@ Talende spejl|Talking mirror|Miroir parlant
 Frøprins|Frog prince|Prince grenouille
 Den grimme ælling|The Ugly Duckling|Le Vilain Petit Canard
 De tre små grise|The Three Little Pigs|Les Trois Petits Cochons
+Prins|Prince|Prince
+Kejser|Emperor|Empereur
+Hofnar|Court jester|Bouffon
+Væbner|Squire|Écuyer
+Bueskytte|Archer|Archer
+Alf|Elf|Elfe
+Dværg|Dwarf|Nain
+Nisse|Christmas elf|Lutin de Noël
+Havmand|Merman|Triton
+Havheks|Sea witch|Sorcière des mers
+Føniks|Phoenix|Phénix
+Kentaur|Centaur|Centaure
+Kyklop|Cyclops|Cyclope
+Hest med vinger|Winged horse|Cheval ailé
+Ildsprudende monster|Fire-breathing monster|Monstre cracheur de feu
+Mumie|Mummy|Momie
+Zombie|Zombie|Zombie
+Skelet|Skeleton|Squelette
+Søuhyre|Sea monster|Monstre marin
+Sneuhyre|Snow monster|Monstre des neiges
+Sværd|Sword|Épée
+Skjold|Shield|Bouclier
+Rustning|Armor|Armure
+Bue og pil|Bow and arrow|Arc et flèche
+Kongekåbe|Royal robe|Manteau royal
+Trone|Throne|Trône
+Vindebro|Drawbridge|Pont-levis
+Voldgrav|Moat|Douves
+Fangekælder|Dungeon|Cachot
+Hemmelig passage|Secret passage|Passage secret
+Heksegryde|Cauldron|Chaudron
+Flyvende kost|Flying broomstick|Balai volant
+Tryllebog|Spellbook|Grimoire
+Kærlighedsdrik|Love potion|Philtre d’amour
+Trylleformular|Magic spell|Formule magique
+Ønskebrønd|Wishing well|Puits à souhaits
+Guldsæk|Bag of gold|Sac d’or
+Glassko|Glass slipper|Pantoufle de verre
+Magiske bønner|Magic beans|Haricots magiques
+Kagemand|Gingerbread man|Bonhomme en pain d’épices
+Rødhætte|Little Red Riding Hood|Le Petit Chaperon rouge
+Hans og Grete|Hansel and Gretel|Hansel et Gretel
+Prinsessen på ærten|The Princess and the Pea|La Princesse au petit pois
+Kejserens nye klæder|The Emperor’s New Clothes|Les Habits neufs de l’empereur
+Guldlok og de tre bjørne|Goldilocks and the Three Bears|Boucle d’or et les Trois Ours
 
 🪐|Rummet|Outer space|Espace
 Solen|The Sun|Le Soleil
@@ -509,6 +1169,51 @@ Nedtælling|Countdown|Compte à rebours
 Krater|Crater|Cratère
 Stjernebillede|Constellation|Constellation
 Tyngdekraft|Gravity|Gravité
+Uranus|Uranus|Uranus
+Solsystemet|Solar system|Système solaire
+Universet|Universe|Univers
+Planet|Planet|Planète
+Stjerne|Star|Étoile
+Supernova|Supernova|Supernova
+Big Bang|Big Bang|Big Bang
+Meteor|Meteor|Météore
+Meteorit|Meteorite|Météorite
+Stjernestøv|Stardust|Poussière d’étoiles
+Nordstjernen|North Star|Étoile polaire
+Karlsvognen|Big Dipper|Grande Casserole
+Saturns ringe|Saturn’s rings|Anneaux de Saturne
+Måneformørkelse|Lunar eclipse|Éclipse lunaire
+Halvmåne|Half moon|Demi-lune
+Nymåne|New moon|Nouvelle lune
+Månesten|Moon rock|Roche lunaire
+Månebil|Moon buggy|Véhicule lunaire
+Rumsonde|Space probe|Sonde spatiale
+Marsrobot|Mars rover|Robot sur Mars
+Rumfærge|Space shuttle|Navette spatiale
+Rumkapsel|Space capsule|Capsule spatiale
+Raketter på ryggen|Jetpack|Réacteur dorsal
+Rakettens motor|Rocket engine|Moteur de fusée
+Affyringsrampe|Launchpad|Pas de tir
+Rumhjelm|Space helmet|Casque spatial
+Iltflaske|Oxygen tank|Bouteille d’oxygène
+Kontrolrum|Mission control|Centre de contrôle
+Astronom|Astronomer|Astronome
+Observatorium|Observatory|Observatoire
+Planetarium|Planetarium|Planétarium
+Lysår|Light-year|Année-lumière
+Lysets hastighed|Speed of light|Vitesse de la lumière
+Kredsløb|Orbit|Orbite
+Atmosfære|Atmosphere|Atmosphère
+Rumskrot|Space junk|Débris spatiaux
+Nødlanding|Emergency landing|Atterrissage d’urgence
+Invasion fra rummet|Alien invasion|Invasion extraterrestre
+Tidsmaskine|Time machine|Machine à voyager dans le temps
+Teleportation|Teleportation|Téléportation
+Raketopsendelse|Rocket launch|Décollage d’une fusée
+Solstorm|Solar storm|Tempête solaire
+Asteroidebælte|Asteroid belt|Ceinture d’astéroïdes
+Rumturist|Space tourist|Touriste spatial
+Første skridt på Månen|First step on the Moon|Premier pas sur la Lune
 
 🎉|Fest og højtider|Celebrations|Fêtes
 Fødselsdag|Birthday|Anniversaire
@@ -541,6 +1246,51 @@ Påskehare|Easter bunny|Lapin de Pâques
 Græskarlygte|Jack-o’-lantern|Citrouille-lanterne
 Stoledans|Musical chairs|Chaises musicales
 Piñata|Piñata|Piñata
+Fødselsdagssang|Birthday song|Chanson d’anniversaire
+Fødselsdagslys|Birthday candles|Bougies d’anniversaire
+Ønskeliste|Wish list|Liste de souhaits
+Gavebord|Gift table|Table des cadeaux
+Gæsteliste|Guest list|Liste des invités
+Vært|Host|Hôte
+Æresgæst|Guest of honor|Invité d’honneur
+Velkomstdrink|Welcome drink|Verre de bienvenue
+Buffet|Buffet|Buffet
+Festmiddag|Banquet|Banquet
+Brud|Bride|Mariée
+Brudgom|Groom|Marié
+Brudepige|Bridesmaid|Demoiselle d’honneur
+Forlover|Best man|Témoin du marié
+Bryllupskage|Wedding cake|Gâteau de mariage
+Bryllupsrejse|Honeymoon|Lune de miel
+Frieri|Marriage proposal|Demande en mariage
+Forlovelse|Engagement|Fiançailles
+Polterabend|Pre-wedding party|Enterrement de vie de célibataire
+Sølvbryllup|Silver wedding anniversary|Noces d’argent
+Champagne|Champagne|Champagne
+Champagneprop|Champagne cork|Bouchon de champagne
+Stjernekaster|Sparkler|Cierge magique
+Serpentiner|Streamers|Serpentins
+Festfløjte|Party blower|Langue de belle-mère
+Guirlande|Garland|Guirlande
+Lyskæde|Fairy lights|Guirlande lumineuse
+Gæstebog|Guest book|Livre d’or
+Fotoboks|Photo booth|Photomaton
+Maskebal|Masquerade ball|Bal masqué
+Julegave|Christmas present|Cadeau de Noël
+Julekugle|Christmas bauble|Boule de Noël
+Mistelten|Mistletoe|Gui
+Adventskalender|Advent calendar|Calendrier de l’Avent
+Julesang|Christmas carol|Chant de Noël
+Påskejagt|Easter egg hunt|Chasse aux œufs
+Mors dag|Mother’s Day|Fête des mères
+Fars dag|Father’s Day|Fête des pères
+Nationaldag|National day|Fête nationale
+Dimission|Graduation|Remise des diplômes
+Parade|Parade|Défilé
+Grillfest|Barbecue party|Barbecue entre amis
+Indflytterfest|Housewarming|Crémaillère
+Skattejagt|Treasure hunt|Chasse au trésor
+Slik eller ballade|Trick or treat|Des bonbons ou un sort
 
 🐚|Under havet|Under the sea|Sous la mer
 Hval|Whale|Baleine
@@ -573,6 +1323,51 @@ Dykkermaske|Diving mask|Masque de plongée
 Luftboble|Air bubble|Bulle d’air
 Havbund|Seabed|Fond marin
 Konkylie|Conch shell|Conque
+Blåhval|Blue whale|Baleine bleue
+Kaskelothval|Sperm whale|Cachalot
+Narhval|Narwhal|Narval
+Søløve|Sea lion|Otarie
+Søko|Manatee|Lamantin
+Hammerhaj|Hammerhead shark|Requin-marteau
+Hvidhaj|Great white shark|Grand requin blanc
+Hvalhaj|Whale shark|Requin-baleine
+Havskildpadde|Sea turtle|Tortue marine
+Flyvefisk|Flying fish|Poisson volant
+Laks|Salmon|Saumon
+Tun|Tuna|Thon
+Torsk|Cod|Cabillaud
+Sild|Herring|Hareng
+Sardin|Sardine|Sardine
+Makrel|Mackerel|Maquereau
+Rødspætte|Plaice|Plie
+Ansjos|Anchovy|Anchois
+Stime|School of fish|Banc de poissons
+Kæmpeblæksprutte|Giant squid|Calmar géant
+Eremitkrebs|Hermit crab|Bernard-l’ermite
+Kammusling|Scallop|Coquille Saint-Jacques
+Søanemone|Sea anemone|Anémone de mer
+Plankton|Plankton|Plancton
+Havsvamp|Sea sponge|Éponge de mer
+Bølge|Wave at sea|Vague
+Tidevand|Tide|Marée
+Malstrøm|Whirlpool|Tourbillon
+Havstrøm|Ocean current|Courant marin
+Isbjerg|Iceberg|Iceberg
+Saltvand|Salt water|Eau salée
+Sandbanke|Sandbar|Banc de sable
+Undervandsgrotte|Underwater cave|Grotte sous-marine
+Dybhav|Deep sea|Abysses
+Skat på havets bund|Sunken treasure|Trésor englouti
+Fiskegarn|Fishing net|Filet de pêche
+Fiskekrog|Fishhook|Hameçon
+Fiskestang|Fishing rod|Canne à pêche
+Periskop|Periscope|Périscope
+Koøje|Porthole|Hublot
+Dykkerklokke|Diving bell|Cloche de plongée
+Undervandskamera|Underwater camera|Appareil photo sous-marin
+Skruen på et skib|Ship propeller|Hélice de bateau
+Redningskrans|Lifebuoy|Bouée de sauvetage
+Flaskepost|Message in a bottle|Bouteille à la mer
 
 🎨|Fritid|Hobbies|Loisirs
 Strikning|Knitting|Tricot
@@ -605,6 +1400,51 @@ Jonglere|Juggle|Jongler
 Lave sæbebobler|Blow bubbles|Faire des bulles
 Bygge sandslot|Build a sandcastle|Faire un château de sable
 Flyve med drone|Fly a drone|Piloter un drone
+Lave en scrapbog|Make a scrapbook|Faire un album souvenir
+Lave papirfly|Fold paper planes|Faire des avions en papier
+Male akvarel|Paint with watercolors|Peindre à l’aquarelle
+Tegne graffiti|Draw graffiti|Faire des graffitis
+Lave en collage|Make a collage|Faire un collage
+Modellere i ler|Sculpt clay|Modeler de l’argile
+Snitte i træ|Carve wood|Sculpter du bois
+Lave perleplader|Make bead art|Faire des perles à repasser
+Flette kurve|Weave baskets|Tresser des paniers
+Pynte en kage|Decorate a cake|Décorer un gâteau
+Bage brød|Bake bread|Faire du pain
+Lave pizza|Make pizza|Faire une pizza
+Lave syltetøj|Make jam|Faire de la confiture
+Grille|Grill food|Faire un barbecue
+Riste skumfiduser|Toast marshmallows|Griller des guimauves
+Spille brætspil|Play board games|Jouer à des jeux de société
+Spille domino|Play dominoes|Jouer aux dominos
+Spille bingo|Play bingo|Jouer au bingo
+Løse sudoku|Solve a sudoku|Faire un sudoku
+Spille rollespil|Role-playing games|Jeux de rôle
+Spille gemmeleg|Play hide-and-seek|Jouer à cache-cache
+Lege fangeleg|Play tag|Jouer au chat
+Kaste frisbee|Throw a Frisbee|Lancer un frisbee
+Svinge en hulahopring|Hula hooping|Faire du hula hoop
+Bygge en hule|Build a blanket fort|Faire une cabane en couvertures
+Samle på mønter|Collect coins|Collectionner des pièces
+Samle på sten|Collect rocks|Collectionner des pierres
+Gå på loppemarked|Visit a flea market|Chiner aux puces
+Gå på svampejagt|Pick mushrooms|Cueillir des champignons
+Kigge på stjerner|Stargazing|Regarder les étoiles
+Gå på picnic|Have a picnic|Faire un pique-nique
+Sove i hængekøje|Nap in a hammock|Dormir dans un hamac
+Fodre ænder|Feed ducks|Nourrir les canards
+Bygge et fuglehus|Build a birdhouse|Fabriquer un nichoir
+Dyrke grøntsager|Grow vegetables|Cultiver des légumes
+Træne hund|Train a dog|Dresser un chien
+Strigle en hest|Groom a horse|Brosser un cheval
+Lave trylletricks|Perform magic tricks|Faire des tours de magie
+Skrive digte|Write poetry|Écrire des poèmes
+Lytte til podcast|Listen to a podcast|Écouter un podcast
+Se en serie|Watch a TV series|Regarder une série
+Optage en film|Shoot a movie|Tourner un film
+Lære et sprog|Learn a language|Apprendre une langue
+Spille teater|Act in a play|Faire du théâtre
+Synge i badet|Sing in the shower|Chanter sous la douche
 
 🤪|Skøre mimer|Silly charades|Mimes loufoques
 En ko på ski|A skiing cow|Une vache à ski
@@ -637,3 +1477,95 @@ Nyse i rummet|Sneeze in space|Éternuer dans l’espace
 Puste en kæmpeballon op|Inflate a giant balloon|Gonfler un ballon géant
 Løbe med svømmefødder|Run in flippers|Courir avec des palmes
 Sove på en kaktus|Sleep on a cactus|Dormir sur un cactus
+En hund med solbriller|A dog in sunglasses|Un chien à lunettes de soleil
+En frø på trampolin|A frog on a trampoline|Une grenouille sur un trampoline
+En bjørn på diskotek|A bear at a disco|Un ours en boîte de nuit
+En ko i en kano|A cow in a canoe|Une vache dans un canoë
+En hest på løbehjul|A horse on a scooter|Un cheval en trottinette
+En haj med bøjle|A shark with braces|Un requin avec un appareil dentaire
+En søvnig ninja|A sleepy ninja|Un ninja endormi
+En travl snegl|A snail in a hurry|Un escargot pressé
+En kanin i rumdragt|A rabbit in a spacesuit|Un lapin en combinaison spatiale
+En tyr på et løbebånd|A bull on a treadmill|Un taureau sur un tapis de course
+En vampyr hos tandlægen|A vampire at the dentist|Un vampire chez le dentiste
+En robot med fladt batteri|A robot with a dead battery|Un robot à court de batterie
+En heks i en bilvask|A witch in a car wash|Une sorcière au lavage auto
+En pirat uden søben|A seasick pirate|Un pirate qui a le mal de mer
+En klodset tryllekunstner|A clumsy magician|Un magicien maladroit
+En superhelt i kø|A superhero in line|Un super-héros qui fait la queue
+En baby med overskæg|A baby with a mustache|Un bébé à moustache
+En bedstemor på skateboard|A grandma on a skateboard|Une mamie en skateboard
+En konge uden bukser|A king with no pants|Un roi sans pantalon
+En kok med ild i hatten|A chef with a hat on fire|Un chef dont la toque brûle
+En snemand i en sauna|A snowman in a sauna|Un bonhomme de neige au sauna
+En dansende kartoffel|A dancing potato|Une patate qui danse
+En flyvende pizza|A flying pizza|Une pizza volante
+En banan til fest|A banana at a party|Une banane à une fête
+Et æg der klækker|An egg hatching|Un œuf qui éclot
+Gå som en krabbe|Walk like a crab|Marcher en crabe
+Gå i alt for store sko|Walk in huge shoes|Marcher avec des chaussures géantes
+Løbe på is|Run on ice|Courir sur la glace
+Sidde på en ballon|Sit on a balloon|S’asseoir sur un ballon
+Falde i en kæmpe kage|Fall into a giant cake|Tomber dans un gâteau géant
+Fange en usynlig bold|Catch an invisible ball|Attraper un ballon invisible
+Spille tennis med en pande|Play tennis with a frying pan|Jouer au tennis avec une poêle
+Børste tænder med en banan|Brush your teeth with a banana|Se brosser les dents avec une banane
+Spise spaghetti med hænderne|Eat spaghetti with your hands|Manger des spaghettis avec les doigts
+Drikke af en utæt kop|Drink from a leaky cup|Boire dans une tasse percée
+Prøve at slikke sin albue|Try to lick your elbow|Essayer de lécher son coude
+Kildre sig selv|Tickle yourself|Se chatouiller
+Klø sig med en gaffel|Scratch with a fork|Se gratter avec une fourchette
+Tage bukser på i blæsevejr|Put on pants in a gale|Enfiler un pantalon en pleine tempête
+Tage en våd badedragt på|Put on a wet swimsuit|Enfiler un maillot mouillé
+Danse med en kost|Dance with a broom|Danser avec un balai
+Prøve at fange vinden|Try to catch the wind|Essayer d’attraper le vent
+Gå tur med en dinosaur|Walk a dinosaur|Promener un dinosaure
+Ride på en struds|Ride an ostrich|Monter sur une autruche
+Skændes med et spejl|Argue with a mirror|Se disputer avec un miroir
+
+🎬|Marvel-film|Marvel films|Films Marvel
+Iron Man|Iron Man|Iron Man
+Iron Man 2|Iron Man 2|Iron Man 2
+Iron Man 3|Iron Man 3|Iron Man 3
+The Incredible Hulk|The Incredible Hulk|L’Incroyable Hulk
+Thor|Thor|Thor
+Thor: The Dark World|Thor: The Dark World|Thor : Le Monde des ténèbres
+Thor: Ragnarok|Thor: Ragnarok|Thor: Ragnarok
+Thor: Love and Thunder|Thor: Love and Thunder|Thor: Love and Thunder
+Captain America: The First Avenger|Captain America: The First Avenger|Captain America: First Avenger
+Captain America: The Winter Soldier|Captain America: The Winter Soldier|Captain America : Le Soldat de l’hiver
+Captain America: Civil War|Captain America: Civil War|Captain America: Civil War
+The Avengers|The Avengers|Avengers
+Avengers: Age of Ultron|Avengers: Age of Ultron|Avengers : L’Ère d’Ultron
+Avengers: Infinity War|Avengers: Infinity War|Avengers: Infinity War
+Avengers: Endgame|Avengers: Endgame|Avengers: Endgame
+Guardians of the Galaxy|Guardians of the Galaxy|Les Gardiens de la Galaxie
+Guardians of the Galaxy Vol. 2|Guardians of the Galaxy Vol. 2|Les Gardiens de la Galaxie Vol. 2
+Guardians of the Galaxy Vol. 3|Guardians of the Galaxy Vol. 3|Les Gardiens de la Galaxie Vol. 3
+Ant-Man|Ant-Man|Ant-Man
+Ant-Man and the Wasp|Ant-Man and the Wasp|Ant-Man et la Guêpe
+Doctor Strange|Doctor Strange|Doctor Strange
+Doctor Strange in the Multiverse of Madness|Doctor Strange in the Multiverse of Madness|Doctor Strange in the Multiverse of Madness
+Black Panther|Black Panther|Black Panther
+Black Panther: Wakanda Forever|Black Panther: Wakanda Forever|Black Panther: Wakanda Forever
+Captain Marvel|Captain Marvel|Captain Marvel
+The Marvels|The Marvels|The Marvels
+Shang-Chi and the Legend of the Ten Rings|Shang-Chi and the Legend of the Ten Rings|Shang-Chi et la Légende des Dix Anneaux
+Eternals|Eternals|Les Éternels
+Black Widow|Black Widow|Black Widow
+Deadpool & Wolverine|Deadpool & Wolverine|Deadpool & Wolverine
+Spider-Man|Spider-Man|Spider-Man
+Spider-Man 2|Spider-Man 2|Spider-Man 2
+Spider-Man 3|Spider-Man 3|Spider-Man 3
+The Amazing Spider-Man|The Amazing Spider-Man|The Amazing Spider-Man
+The Amazing Spider-Man 2|The Amazing Spider-Man 2|The Amazing Spider-Man : Le Destin d’un héros
+Spider-Man: Homecoming|Spider-Man: Homecoming|Spider-Man: Homecoming
+Spider-Man: Far From Home|Spider-Man: Far From Home|Spider-Man: Far From Home
+Spider-Man: No Way Home|Spider-Man: No Way Home|Spider-Man: No Way Home
+Spider-Man: Into the Spider-Verse|Spider-Man: Into the Spider-Verse|Spider-Man: New Generation
+Spider-Man: Across the Spider-Verse|Spider-Man: Across the Spider-Verse|Spider-Man: Across the Spider-Verse
+X-Men|X-Men|X-Men
+X-Men 2|X-Men 2|X-Men 2
+X-Men: The Last Stand|X-Men: The Last Stand|X-Men : L’Affrontement final
+X-Men: First Class|X-Men: First Class|X-Men : Le Commencement
+X-Men: Days of Future Past|X-Men: Days of Future Past|X-Men: Days of Future Past
