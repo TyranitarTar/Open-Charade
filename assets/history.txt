@@ -1,0 +1,16 @@
+1.3
+Tilt Party hedder nu Open Charade. Vælg 15°, 25° eller 40°, indstil op og ned hver for sig, og prøv før spillet. Søg efter nye versioner her.
+Tilt Party is now Open Charade. Pick 15°, 25° or 40°, set each direction separately and practice before you play. Check for new versions here.
+Tilt Party devient Open Charade. Choisis 15°, 25° ou 40°, règle chaque sens séparément et teste avant de jouer. Vérifie les mises à jour ici.
+1.2
+20 kategorier med 600 kort pr. sprog. Ti nye illustrationer, genvej til de nye kategorier og versionshistorik. Den blandede bunke starter på en frisk.
+20 categories with 600 cards per language. Ten new illustrations, a shortcut to new categories and version history. The mixed deck starts fresh.
+20 catégories et 600 cartes par langue. Dix nouvelles illustrations, un raccourci vers les nouveautés et l’historique des versions. Le paquet mélangé repart à zéro.
+1.1
+Kun vip som standard. Mindre vip, hurtigere svar og valgfri tid fra 5 til 3600 sekunder. Nyt design og en blandet bunke med 300 kort.
+Tilt only by default. Smaller tilts, faster feedback and custom rounds from 5 to 3600 seconds. New artwork and a mixed deck of 300 cards.
+Inclinaison seule par défaut. Gestes plus légers, réactions plus rapides et durée réglable de 5 à 3600 secondes. Nouveau design et paquet de 300 cartes mélangées.
+1.0
+Første udgave med 10 kategorier og 300 kort på dansk, engelsk og fransk. Offline-spil med vip, knapper, lyd og point.
+First release with 10 categories and 300 cards in Danish, English and French. Offline play with tilt, buttons, sound and scoring.
+Première version avec 10 catégories et 300 cartes en danois, anglais et français. Jeu hors ligne avec inclinaison, boutons, son et score.

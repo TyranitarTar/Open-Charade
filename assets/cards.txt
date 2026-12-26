@@ -1,0 +1,639 @@
+🐯|Dyr|Animals|Animaux
+Giraf|Giraffe|Girafe
+Elefant|Elephant|Éléphant
+Pingvin|Penguin|Manchot
+Hund|Dog|Chien
+Kat|Cat|Chat
+Kænguru|Kangaroo|Kangourou
+Slange|Snake|Serpent
+Gorilla|Gorilla|Gorille
+Delfin|Dolphin|Dauphin
+Krokodille|Crocodile|Crocodile
+Flamingo|Flamingo|Flamant rose
+Tiger|Tiger|Tigre
+Haj|Shark|Requin
+Blæksprutte|Octopus|Poulpe
+Skildpadde|Turtle|Tortue
+Kanin|Rabbit|Lapin
+Bi|Bee|Abeille
+Sommerfugl|Butterfly|Papillon
+Hest|Horse|Cheval
+Gris|Pig|Cochon
+Løve|Lion|Lion
+Isbjørn|Polar bear|Ours polaire
+Ko|Cow|Vache
+Hane|Rooster|Coq
+Flagermus|Bat|Chauve-souris
+Papegøje|Parrot|Perroquet
+Frø|Frog|Grenouille
+Påfugl|Peacock|Paon
+Snegl|Snail|Escargot
+Krabbe|Crab|Crabe
+
+🍕|Mad og drikke|Food & drink|À table
+Pizza|Pizza|Pizza
+Banan|Banana|Banane
+Majskolbe|Corn on the cob|Épi de maïs
+Isvaffel|Ice cream cone|Cornet de glace
+Burger|Burger|Hamburger
+Spaghetti|Spaghetti|Spaghettis
+Popcorn|Popcorn|Pop-corn
+Pandekage|Pancake|Crêpe
+Citron|Lemon|Citron
+Vandmelon|Watermelon|Pastèque
+Kaffe|Coffee|Café
+Sushi|Sushi|Sushi
+Chili|Chili pepper|Piment
+Gulerod|Carrot|Carotte
+Chokolade|Chocolate|Chocolat
+Croissant|Croissant|Croissant
+Fødselsdagskage|Birthday cake|Gâteau d’anniversaire
+Pommes frites|Fries|Frites
+Suppe|Soup|Soupe
+Spejlæg|Fried egg|Œuf au plat
+Tyggegummi|Chewing gum|Chewing-gum
+Kokosnød|Coconut|Noix de coco
+Milkshake|Milkshake|Milk-shake
+Hotdog|Hot dog|Hot-dog
+Løg|Onion|Oignon
+Honning|Honey|Miel
+Agurk|Cucumber|Concombre
+Ost|Cheese|Fromage
+Lakrids|Liquorice|Réglisse
+Jordbær|Strawberry|Fraise
+
+🏰|Disney-film|Disney films|Films Disney
+Løvernes konge|The Lion King|Le Roi Lion
+Frost|Frozen|La Reine des neiges
+Den lille havfrue|The Little Mermaid|La Petite Sirène
+Aladdin|Aladdin|Aladdin
+Askepot|Cinderella|Cendrillon
+Skønheden og Udyret|Beauty and the Beast|La Belle et la Bête
+Junglebogen|The Jungle Book|Le Livre de la jungle
+Dumbo|Dumbo|Dumbo
+Bambi|Bambi|Bambi
+Pinocchio|Pinocchio|Pinocchio
+Vaiana|Moana|Vaiana
+Mulan|Mulan|Mulan
+Tornerose|Sleeping Beauty|La Belle au bois dormant
+Tarzan|Tarzan|Tarzan
+Find Nemo|Finding Nemo|Le Monde de Nemo
+Toy Story|Toy Story|Toy Story
+Biler|Cars|Cars
+Ratatouille|Ratatouille|Ratatouille
+Op|Up|Là-haut
+Inderst inde|Inside Out|Vice-versa
+De utrolige|The Incredibles|Les Indestructibles
+Peter Pan|Peter Pan|Peter Pan
+Robin Hood|Robin Hood|Robin des Bois
+Encanto|Encanto|Encanto
+Coco|Coco|Coco
+Lilo & Stitch|Lilo & Stitch|Lilo et Stitch
+Klokkeren fra Notre Dame|The Hunchback of Notre Dame|Le Bossu de Notre-Dame
+Alice i Eventyrland|Alice in Wonderland|Alice au pays des merveilles
+Lady og Vagabonden|Lady and the Tramp|La Belle et le Clochard
+To på flugt|Tangled|Raiponce
+
+⚽|Sport|Sports|Sports
+Fodbold|Football|Football
+Håndbold|Handball|Handball
+Tennis|Tennis|Tennis
+Basketball|Basketball|Basket-ball
+Golf|Golf|Golf
+Svømning|Swimming|Natation
+Boksning|Boxing|Boxe
+Ridning|Horse riding|Équitation
+Bueskydning|Archery|Tir à l’arc
+Bordtennis|Table tennis|Tennis de table
+Skiløb|Skiing|Ski
+Ishockey|Ice hockey|Hockey sur glace
+Badminton|Badminton|Badminton
+Volleyball|Volleyball|Volley-ball
+Bowling|Bowling|Bowling
+Surfing|Surfing|Surf
+Cykling|Cycling|Cyclisme
+Vægtløftning|Weightlifting|Haltérophilie
+Klatring|Climbing|Escalade
+Fægtning|Fencing|Escrime
+Roning|Rowing|Aviron
+Kunstskøjteløb|Figure skating|Patinage artistique
+Karate|Karate|Karaté
+Spydkast|Javelin throw|Lancer du javelot
+Længdespring|Long jump|Saut en longueur
+Baseball|Baseball|Base-ball
+Maraton|Marathon|Marathon
+Brydning|Wrestling|Lutte
+Snowboard|Snowboarding|Snowboard
+Stangspring|Pole vault|Saut à la perche
+
+🧑‍🍳|Job|Jobs|Métiers
+Kok|Chef|Chef de cuisine
+Brandmand|Firefighter|Pompier
+Tandlæge|Dentist|Dentiste
+Pilot|Pilot|Pilote
+Lærer|Teacher|Professeur
+Frisør|Hairdresser|Coiffeur
+Læge|Doctor|Médecin
+Sygeplejerske|Nurse|Infirmière
+Bager|Baker|Boulanger
+Astronaut|Astronaut|Astronaute
+Dyrlæge|Vet|Vétérinaire
+Landmand|Farmer|Agriculteur
+Fotograf|Photographer|Photographe
+Postbud|Postal worker|Facteur
+Murer|Bricklayer|Maçon
+Maler|Painter|Peintre
+Fisker|Fisherman|Pêcheur
+Politibetjent|Police officer|Policier
+Dommer|Judge|Juge
+Mekaniker|Mechanic|Mécanicien
+Tjener|Waiter|Serveur
+Buschauffør|Bus driver|Chauffeur de bus
+Tryllekunstner|Magician|Magicien
+Gartner|Gardener|Jardinier
+Livredder|Lifeguard|Maître-nageur
+Skuespiller|Actor|Acteur
+Sanger|Singer|Chanteur
+Tømrer|Carpenter|Charpentier
+Bibliotekar|Librarian|Bibliothécaire
+Detektiv|Detective|Détective
+
+🎭|Gør det!|Act it out!|Mime-le !
+Børste tænder|Brush your teeth|Se brosser les dents
+Slå græs|Mow the lawn|Tondre la pelouse
+Fange en fisk|Catch a fish|Attraper un poisson
+Bage en kage|Bake a cake|Faire un gâteau
+Skifte en ble|Change a diaper|Changer une couche
+Snorke|Snore|Ronfler
+Nyse|Sneeze|Éternuer
+Tage en selfie|Take a selfie|Prendre un selfie
+Gå på line|Walk a tightrope|Marcher sur un fil
+Pakke en gave ind|Wrap a gift|Emballer un cadeau
+Puste en ballon op|Blow up a balloon|Gonfler un ballon
+Støvsuge|Vacuum|Passer l’aspirateur
+Vaske vinduer|Wash windows|Laver les vitres
+Gå tur med hunden|Walk the dog|Promener le chien
+Binde snørebånd|Tie your shoes|Faire ses lacets
+Køre bil|Drive a car|Conduire
+Flyve med drage|Fly a kite|Faire voler un cerf-volant
+Gå i søvne|Sleepwalk|Marcher en dormant
+Bygge en snemand|Build a snowman|Faire un bonhomme de neige
+Ro en båd|Row a boat|Ramer
+Hoppe i sjippetov|Skip rope|Sauter à la corde
+Ryste af kulde|Shiver|Grelotter
+Spille luftguitar|Play air guitar|Jouer de la guitare imaginaire
+Fange en flue|Catch a fly|Attraper une mouche
+Rede hår|Comb your hair|Se peigner
+Skrælle kartofler|Peel potatoes|Éplucher des pommes de terre
+Vaske op|Wash dishes|Faire la vaisselle
+Lægge makeup|Put on makeup|Se maquiller
+Rutsje|Go down a slide|Faire du toboggan
+Gå som en robot|Walk like a robot|Marcher comme un robot
+
+🚀|På farten|Transport|Transports
+Bil|Car|Voiture
+Bus|Bus|Bus
+Cykel|Bicycle|Vélo
+Tog|Train|Train
+Helikopter|Helicopter|Hélicoptère
+Fly|Plane|Avion
+Raket|Rocket|Fusée
+Ubåd|Submarine|Sous-marin
+Sejlbåd|Sailboat|Voilier
+Motorcykel|Motorcycle|Moto
+Traktor|Tractor|Tracteur
+Ambulance|Ambulance|Ambulance
+Brandbil|Fire engine|Camion de pompiers
+Taxi|Taxi|Taxi
+Løbehjul|Kick scooter|Trottinette
+Skateboard|Skateboard|Skateboard
+Rulleskøjter|Roller skates|Patins à roulettes
+Kano|Canoe|Canoë
+Færge|Ferry|Ferry
+Luftballon|Hot air balloon|Montgolfière
+Lastbil|Truck|Camion
+Gravemaskine|Excavator|Pelleteuse
+Hestevogn|Horse carriage|Calèche
+Kælk|Sled|Luge
+Kørestol|Wheelchair|Fauteuil roulant
+Barnevogn|Pram|Landau
+Metro|Subway|Métro
+Svævebane|Cable car|Téléphérique
+Enhjulet cykel|Unicycle|Monocycle
+Vandscooter|Jet ski|Jet-ski
+
+🎸|Musik|Music|Musique
+Guitar|Guitar|Guitare
+Klaver|Piano|Piano
+Trommer|Drums|Batterie
+Violin|Violin|Violon
+Trompet|Trumpet|Trompette
+Saxofon|Saxophone|Saxophone
+Fløjte|Flute|Flûte
+Harpe|Harp|Harpe
+Harmonika|Accordion|Accordéon
+Mundharmonika|Harmonica|Harmonica
+Dirigent|Conductor|Chef d’orchestre
+Rockstjerne|Rock star|Star du rock
+Opera|Opera|Opéra
+Ballet|Ballet|Ballet
+Disco|Disco|Disco
+Mikrofon|Microphone|Micro
+Høretelefoner|Headphones|Casque audio
+Koncert|Concert|Concert
+DJ|DJ|DJ
+Karaoke|Karaoke|Karaoké
+Kor|Choir|Chorale
+Vuggevise|Lullaby|Berceuse
+Tamburin|Tambourine|Tambourin
+Triangel|Triangle|Triangle
+Sækkepibe|Bagpipes|Cornemuse
+Banjo|Banjo|Banjo
+Cello|Cello|Violoncelle
+Breakdance|Breakdancing|Breakdance
+Tango|Tango|Tango
+Musikfestival|Music festival|Festival de musique
+
+🏖️|Steder|Places|Lieux
+Strand|Beach|Plage
+Lufthavn|Airport|Aéroport
+Biograf|Cinema|Cinéma
+Bibliotek|Library|Bibliothèque
+Hospital|Hospital|Hôpital
+Skole|School|École
+Zoologisk have|Zoo|Zoo
+Cirkus|Circus|Cirque
+Restaurant|Restaurant|Restaurant
+Supermarked|Supermarket|Supermarché
+Svømmehal|Swimming pool|Piscine
+Museum|Museum|Musée
+Slot|Castle|Château
+Ørken|Desert|Désert
+Regnskov|Rainforest|Forêt tropicale
+Månen|The Moon|La Lune
+Bondegård|Farm|Ferme
+Campingplads|Campsite|Camping
+Legeplads|Playground|Aire de jeux
+Forlystelsespark|Amusement park|Parc d’attractions
+Rumstation|Space station|Station spatiale
+Fængsel|Prison|Prison
+Hotel|Hotel|Hôtel
+Køkken|Kitchen|Cuisine
+Badeværelse|Bathroom|Salle de bains
+Bageri|Bakery|Boulangerie
+Stadion|Stadium|Stade
+Togstation|Train station|Gare
+Vulkan|Volcano|Volcan
+Nordpolen|North Pole|Pôle Nord
+
+💡|Hverdagsting|Everyday objects|Objets du quotidien
+Paraply|Umbrella|Parapluie
+Tandbørste|Toothbrush|Brosse à dents
+Pude|Pillow|Oreiller
+Håndklæde|Towel|Serviette
+Nøgle|Key|Clé
+Mobiltelefon|Mobile phone|Téléphone portable
+Briller|Glasses|Lunettes
+Saks|Scissors|Ciseaux
+Hammer|Hammer|Marteau
+Lommelygte|Flashlight|Lampe de poche
+Vækkeur|Alarm clock|Réveil
+Spejl|Mirror|Miroir
+Stol|Chair|Chaise
+Rygsæk|Backpack|Sac à dos
+Kuffert|Suitcase|Valise
+Fjernbetjening|Remote control|Télécommande
+Køleskab|Fridge|Réfrigérateur
+Brødrister|Toaster|Grille-pain
+Hårtørrer|Hair dryer|Sèche-cheveux
+Kost|Broom|Balai
+Stegepande|Frying pan|Poêle
+Ske|Spoon|Cuillère
+Gaffel|Fork|Fourchette
+Tændstik|Matchstick|Allumette
+Stearinlys|Candle|Bougie
+Toiletpapir|Toilet paper|Papier toilette
+Vaskemaskine|Washing machine|Machine à laver
+Tastatur|Keyboard|Clavier
+Flaske|Bottle|Bouteille
+Sok|Sock|Chaussette
+
+🌍|Lande|Countries|Pays
+Danmark|Denmark|Danemark
+Frankrig|France|France
+Italien|Italy|Italie
+Spanien|Spain|Espagne
+Sverige|Sweden|Suède
+Norge|Norway|Norvège
+Finland|Finland|Finlande
+Island|Iceland|Islande
+Tyskland|Germany|Allemagne
+Grækenland|Greece|Grèce
+Portugal|Portugal|Portugal
+Nederlandene|Netherlands|Pays-Bas
+Irland|Ireland|Irlande
+Storbritannien|United Kingdom|Royaume-Uni
+Schweiz|Switzerland|Suisse
+Østrig|Austria|Autriche
+Polen|Poland|Pologne
+Japan|Japan|Japon
+Kina|China|Chine
+Indien|India|Inde
+Thailand|Thailand|Thaïlande
+Egypten|Egypt|Égypte
+Kenya|Kenya|Kenya
+Sydafrika|South Africa|Afrique du Sud
+Australien|Australia|Australie
+Canada|Canada|Canada
+USA|United States|États-Unis
+Mexico|Mexico|Mexique
+Brasilien|Brazil|Brésil
+Argentina|Argentina|Argentine
+
+👕|Tøj og tilbehør|What to wear|Vêtements
+T-shirt|T-shirt|T-shirt
+Jeans|Jeans|Jean
+Kjole|Dress|Robe
+Nederdel|Skirt|Jupe
+Shorts|Shorts|Short
+Jakkesæt|Suit|Costume
+Slips|Tie|Cravate
+Sløjfe|Bow tie|Nœud papillon
+Skjorte|Shirt|Chemise
+Regnjakke|Raincoat|Imperméable
+Vinterfrakke|Winter coat|Manteau d’hiver
+Hættetrøje|Hoodie|Sweat à capuche
+Uldtrøje|Wool sweater|Pull en laine
+Pyjamas|Pajamas|Pyjama
+Badekåbe|Bathrobe|Peignoir
+Badedragt|Swimsuit|Maillot de bain
+Gummistøvler|Rain boots|Bottes de pluie
+Sandaler|Sandals|Sandales
+Høje hæle|High heels|Talons hauts
+Hjemmesko|Slippers|Chaussons
+Kasket|Baseball cap|Casquette
+Stråhat|Straw hat|Chapeau de paille
+Hue|Beanie|Bonnet
+Halstørklæde|Scarf|Écharpe
+Vanter|Mittens|Moufles
+Bælte|Belt|Ceinture
+Armbåndsur|Wristwatch|Montre
+Øreringe|Earrings|Boucles d’oreilles
+Halskæde|Necklace|Collier
+Solbriller|Sunglasses|Lunettes de soleil
+
+😄|Følelser|Feelings|Émotions
+Glad|Happy|Joyeux
+Trist|Sad|Triste
+Vred|Angry|En colère
+Bange|Scared|Effrayé
+Overrasket|Surprised|Surpris
+Flov|Embarrassed|Gêné
+Forelsket|In love|Amoureux
+Jaloux|Jealous|Jaloux
+Stolt|Proud|Fier
+Nervøs|Nervous|Nerveux
+Forvirret|Confused|Perplexe
+Begejstret|Excited|Enthousiaste
+Skuffet|Disappointed|Déçu
+Lettet|Relieved|Soulagé
+Bekymret|Worried|Inquiet
+Utålmodig|Impatient|Impatient
+Genert|Shy|Timide
+Nysgerrig|Curious|Curieux
+Ensom|Lonely|Seul
+Taknemmelig|Grateful|Reconnaissant
+Mistænksom|Suspicious|Méfiant
+Frustreret|Frustrated|Frustré
+Modig|Brave|Courageux
+Rørt|Moved|Ému
+Hjemve|Homesick|Le mal du pays
+Keder sig|Bored|Ennuyé
+Søvnig|Sleepy|Somnolent
+Afslappet|Relaxed|Détendu
+Frastødt|Disgusted|Dégoûté
+Selvsikker|Confident|Sûr de soi
+
+🌈|Natur og vejr|Nature & weather|Nature et météo
+Regnbue|Rainbow|Arc-en-ciel
+Torden|Thunder|Tonnerre
+Lyn|Lightning|Éclair
+Storm|Storm|Tempête
+Tornado|Tornado|Tornade
+Snestorm|Blizzard|Tempête de neige
+Hagl|Hail|Grêle
+Regndråbe|Raindrop|Goutte de pluie
+Snefnug|Snowflake|Flocon de neige
+Tåge|Fog|Brouillard
+Sky|Cloud|Nuage
+Solnedgang|Sunset|Coucher de soleil
+Nordlys|Northern lights|Aurores boréales
+Vandfald|Waterfall|Cascade
+Flod|River|Fleuve
+Sø|Lake|Lac
+Bjerg|Mountain|Montagne
+Hule|Cave|Grotte
+Jordskælv|Earthquake|Tremblement de terre
+Lavine|Avalanche|Avalanche
+Gletsjer|Glacier|Glacier
+Kaktus|Cactus|Cactus
+Solsikke|Sunflower|Tournesol
+Egetræ|Oak tree|Chêne
+Fyrretræ|Pine tree|Pin
+Mælkebøtte|Dandelion|Pissenlit
+Svamp|Mushroom|Champignon
+Bregne|Fern|Fougère
+Edderkoppespind|Spiderweb|Toile d’araignée
+Vandpyt|Puddle|Flaque d’eau
+
+🪄|Eventyr og magi|Fairy tales|Contes et magie
+Drage|Dragon|Dragon
+Enhjørning|Unicorn|Licorne
+Heks|Witch|Sorcière
+Troldmand|Wizard|Sorcier
+Fe|Fairy|Fée
+Kæmpe|Giant|Géant
+Trold|Troll|Troll
+Havfrue|Mermaid|Sirène
+Varulv|Werewolf|Loup-garou
+Vampyr|Vampire|Vampire
+Spøgelse|Ghost|Fantôme
+Ridder|Knight|Chevalier
+Prinsesse|Princess|Princesse
+Konge|King|Roi
+Dronning|Queen|Reine
+Tryllestav|Magic wand|Baguette magique
+Trylledrik|Magic potion|Potion magique
+Flyvende tæppe|Flying carpet|Tapis volant
+Krystalkugle|Crystal ball|Boule de cristal
+Skattekiste|Treasure chest|Coffre au trésor
+Usynlighedskappe|Invisibility cloak|Cape d’invisibilité
+Fortryllet skov|Enchanted forest|Forêt enchantée
+Kongekrone|Royal crown|Couronne royale
+Guldæble|Golden apple|Pomme d’or
+Magisk lampe|Magic lamp|Lampe magique
+Forbandelse|Curse|Malédiction
+Talende spejl|Talking mirror|Miroir parlant
+Frøprins|Frog prince|Prince grenouille
+Den grimme ælling|The Ugly Duckling|Le Vilain Petit Canard
+De tre små grise|The Three Little Pigs|Les Trois Petits Cochons
+
+🪐|Rummet|Outer space|Espace
+Solen|The Sun|Le Soleil
+Jorden|Earth|La Terre
+Mars|Mars|Mars
+Venus|Venus|Vénus
+Jupiter|Jupiter|Jupiter
+Saturn|Saturn|Saturne
+Merkur|Mercury|Mercure
+Neptun|Neptune|Neptune
+Pluto|Pluto|Pluton
+Stjerneskud|Shooting star|Étoile filante
+Komet|Comet|Comète
+Asteroide|Asteroid|Astéroïde
+Sort hul|Black hole|Trou noir
+Mælkevejen|Milky Way|Voie lactée
+Galakse|Galaxy|Galaxie
+Solformørkelse|Solar eclipse|Éclipse solaire
+Fuldmåne|Full moon|Pleine lune
+Rumdragt|Spacesuit|Combinaison spatiale
+Månelanding|Moon landing|Alunissage
+Rumvandring|Spacewalk|Sortie dans l’espace
+Vægtløshed|Weightlessness|Apesanteur
+Satellit|Satellite|Satellite
+Stjernekikkert|Telescope|Télescope
+Rumvæsen|Alien|Extraterrestre
+Flyvende tallerken|Flying saucer|Soucoupe volante
+Rumskib|Spaceship|Vaisseau spatial
+Nedtælling|Countdown|Compte à rebours
+Krater|Crater|Cratère
+Stjernebillede|Constellation|Constellation
+Tyngdekraft|Gravity|Gravité
+
+🎉|Fest og højtider|Celebrations|Fêtes
+Fødselsdag|Birthday|Anniversaire
+Bryllup|Wedding|Mariage
+Nytårsaften|New Year’s Eve|Réveillon du Nouvel An
+Juleaften|Christmas Eve|Réveillon de Noël
+Påske|Easter|Pâques
+Halloween|Halloween|Halloween
+Valentinsdag|Valentine’s Day|Saint-Valentin
+Karneval|Carnival|Carnaval
+Kostumefest|Costume party|Bal costumé
+Overraskelsesfest|Surprise party|Fête surprise
+Havefest|Garden party|Fête dans le jardin
+Pyjamasfest|Slumber party|Soirée pyjama
+Fyrværkeri|Fireworks|Feu d’artifice
+Konfetti|Confetti|Confettis
+Festhat|Party hat|Chapeau de fête
+Diskokugle|Disco ball|Boule à facettes
+Dansegulv|Dance floor|Piste de danse
+Gavepapir|Wrapping paper|Papier cadeau
+Invitation|Invitation|Invitation
+Skåltale|Toast|Discours de fête
+Brudebuket|Bridal bouquet|Bouquet de la mariée
+Vielsesring|Wedding ring|Alliance
+Juletræ|Christmas tree|Sapin de Noël
+Julemanden|Santa Claus|Père Noël
+Julesok|Christmas stocking|Chaussette de Noël
+Påskeæg|Easter egg|Œuf de Pâques
+Påskehare|Easter bunny|Lapin de Pâques
+Græskarlygte|Jack-o’-lantern|Citrouille-lanterne
+Stoledans|Musical chairs|Chaises musicales
+Piñata|Piñata|Piñata
+
+🐚|Under havet|Under the sea|Sous la mer
+Hval|Whale|Baleine
+Søhest|Seahorse|Hippocampe
+Søstjerne|Starfish|Étoile de mer
+Vandmand|Jellyfish|Méduse
+Søpindsvin|Sea urchin|Oursin
+Musling|Mussel|Moule
+Østers|Oyster|Huître
+Perle|Pearl|Perle
+Koralrev|Coral reef|Récif corallien
+Tang|Seaweed|Algue
+Hummer|Lobster|Homard
+Reje|Shrimp|Crevette
+Klovnfisk|Clownfish|Poisson-clown
+Sværdfisk|Swordfish|Espadon
+Kuglefisk|Pufferfish|Poisson-globe
+Ål|Eel|Anguille
+Rokke|Stingray|Raie
+Sæl|Seal|Phoque
+Hvalros|Walrus|Morse
+Spækhugger|Orca|Orque
+Havodder|Sea otter|Loutre de mer
+Skibsvrag|Shipwreck|Épave
+Anker|Anchor|Ancre
+Dykker|Scuba diver|Plongeur
+Snorkel|Snorkel|Tuba
+Svømmefødder|Flippers|Palmes
+Dykkermaske|Diving mask|Masque de plongée
+Luftboble|Air bubble|Bulle d’air
+Havbund|Seabed|Fond marin
+Konkylie|Conch shell|Conque
+
+🎨|Fritid|Hobbies|Loisirs
+Strikning|Knitting|Tricot
+Hækling|Crochet|Crochet
+Syning|Sewing|Couture
+Broderi|Embroidery|Broderie
+Keramik|Pottery|Poterie
+Origami|Origami|Origami
+Tegne en tegneserie|Draw a comic|Dessiner une BD
+Male et portræt|Paint a portrait|Peindre un portrait
+Læse en bog|Read a book|Lire un livre
+Skrive dagbog|Keep a diary|Tenir un journal
+Lægge puslespil|Do a jigsaw puzzle|Faire un puzzle
+Spille skak|Play chess|Jouer aux échecs
+Spille kort|Play cards|Jouer aux cartes
+Spille computerspil|Play video games|Jouer aux jeux vidéo
+Løse krydsord|Do a crossword|Faire des mots croisés
+Samle på frimærker|Collect stamps|Collectionner des timbres
+Bygge modelfly|Build model planes|Construire des avions miniatures
+Lave smykker|Make jewelry|Fabriquer des bijoux
+Se på fugle|Birdwatching|Observer les oiseaux
+Vandre|Go hiking|Faire de la randonnée
+Slå telt op|Pitch a tent|Monter une tente
+Tænde bål|Light a campfire|Allumer un feu de camp
+Plukke bær|Pick berries|Cueillir des baies
+Plante blomster|Plant flowers|Planter des fleurs
+Dyrke yoga|Practice yoga|Faire du yoga
+Meditere|Meditate|Méditer
+Jonglere|Juggle|Jongler
+Lave sæbebobler|Blow bubbles|Faire des bulles
+Bygge sandslot|Build a sandcastle|Faire un château de sable
+Flyve med drone|Fly a drone|Piloter un drone
+
+🤪|Skøre mimer|Silly charades|Mimes loufoques
+En ko på ski|A skiing cow|Une vache à ski
+En dansende robot|A dancing robot|Un robot qui danse
+En hund til frisøren|A dog at the salon|Un chien chez le coiffeur
+En pingvin på date|A penguin on a date|Un manchot en rendez-vous amoureux
+En snorkende drage|A snoring dragon|Un dragon qui ronfle
+En abe på cykel|A monkey on a bike|Un singe à vélo
+En ninja med hikke|A ninja with hiccups|Un ninja qui a le hoquet
+En kat i bad|A cat in the bath|Un chat dans le bain
+En elefant i ballet|An elephant doing ballet|Un éléphant qui danse le ballet
+En pirat på rulleskøjter|A roller-skating pirate|Un pirate en patins à roulettes
+En zombie til yoga|A zombie doing yoga|Un zombie qui fait du yoga
+En kylling i modvind|A chicken in a headwind|Un poulet face au vent
+En frø i høje hæle|A frog in high heels|Une grenouille en talons hauts
+En gorilla med tandpine|A gorilla with a toothache|Un gorille qui a mal aux dents
+En syngende fisk|A singing fish|Un poisson qui chante
+En snegl i et kapløb|A snail in a race|Un escargot en pleine course
+En bange superhelt|A scared superhero|Un super-héros qui a peur
+En heks på støvsuger|A witch riding a vacuum|Une sorcière sur un aspirateur
+En klovn i en elevator|A clown in an elevator|Un clown dans un ascenseur
+En giraf i en lille bil|A giraffe in a tiny car|Une girafe dans une petite voiture
+Gå på varm lava|Walk on hot lava|Marcher sur de la lave
+Sidde fast i tyggegummi|Get stuck in gum|Être collé à un chewing-gum
+Spise usynlig suppe|Eat invisible soup|Manger une soupe invisible
+Slås med en paraply|Fight an umbrella|Se battre avec un parapluie
+Fange sin egen skygge|Catch your shadow|Attraper son ombre
+Danse i slowmotion|Dance in slow motion|Danser au ralenti
+Nyse i rummet|Sneeze in space|Éternuer dans l’espace
+Puste en kæmpeballon op|Inflate a giant balloon|Gonfler un ballon géant
+Løbe med svømmefødder|Run in flippers|Courir avec des palmes
+Sove på en kaktus|Sleep on a cactus|Dormir sur un cactus

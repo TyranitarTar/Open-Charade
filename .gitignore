@@ -1,0 +1,12 @@
+.tools/
+out/
+*.jks
+*.idsig
+
+*.keystore
+*.p12
+*.pem
+*.key
+*.zip
+/*.apk
+.env*
