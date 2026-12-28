@@ -1,3 +1,7 @@
+1.5
+12 klassikere, tre temamapper og ingen gentagelser før en ny session. Skærmen låses under spillet. Vælg lyst eller mørkt tema, menuikon og vibration. Nye lyde og animationer.
+12 classics, three themed folders and no repeats until you start a new session. Orientation locks during play. Choose a light or dark theme, menu icon and vibration. New sound effects and animations.
+12 classiques, trois dossiers et aucune répétition avant une nouvelle session. Orientation verrouillée en jeu. Choisis le thème clair ou sombre, l’icône du menu et les vibrations. Nouveaux sons et animations.
 1.4.1
 Opdateringstjek sammenligner to svar fra GitHub og viser både den installerede og den tilgængelige version.
 Update checks compare two GitHub responses and show both the installed and available versions.

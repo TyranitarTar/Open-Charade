@@ -22,30 +22,31 @@ class Game {
   }
   return all;
  }
- static String bagKey(int index,int mix){
-  if(index==mix)return "mix.v14";
-  return index<10?"bag"+index:"deck."+index;
- }
- static List<Integer> shuffle(int count,String saved){
-  List<Integer> bag=new ArrayList<>();
-  if(!saved.isEmpty())for(String s:saved.split(","))bag.add(Integer.valueOf(s));
-  List<Integer> more=new ArrayList<>();
-  for(int i=0;i<count;i++)if(!bag.contains(i))more.add(i);
-  Collections.shuffle(more);
-  bag.addAll(more);
-  return bag;
+ // All decks and their subsets share an English card ID across languages.
+ static class Session {
+  final Set<String> seen=new HashSet<>();
+  String id(String[] card){return card[1];}
+  boolean show(String[] card){return seen.add(id(card));}
+  List<Integer> draw(Deck d){
+   List<Integer> out=new ArrayList<>();
+   for(int i=0;i<d.cards.size();i++)if(!seen.contains(id(d.cards.get(i))))out.add(i);
+   Collections.shuffle(out);
+   return out;
+  }
+  int remaining(Deck d){
+   int n=0;
+   for(String[] card:d.cards)if(!seen.contains(id(card)))n++;
+   return n;
+  }
  }
  static final int[] TIMES={30,60,90,120,180,300};
  static boolean valid(int s){return s>=5 && s<=3600;}
  static String clock(int s){return s/60+":"+(s%60<10?"0":"")+s%60;}
- static void refill(List<Integer> order,int size){
-  int previous=order.get(order.size()-1);
-  List<Integer> next=shuffle(size,"");
-  if(size>1 && next.get(0)==previous)Collections.swap(next,0,1);
-  order.addAll(next);
+ static boolean horizontal(int page){
+  return page==2||page==3||page==4||page==8||page==11||page==12;
  }
- static final int[] CLASSICS={0,1,5,3,4,6,7,8,9,11};
- static final int[] THEMES={2,20,19,10,12,13,14,15,16,17,18};
+ static final int[] CLASSICS={0,1,5,3,4,6,7,8,9,11,10,12};
+ static final int[][] FOLDERS={{2,20,14},{13,15,17},{16,18,19}};
  static Deck films(Deck all,int index,int section){
   if(section==0)return all;
   Deck result=new Deck(all.title);
@@ -127,6 +128,9 @@ class Game {
   return true;
  }
 }
+
+
+
 
 
 
