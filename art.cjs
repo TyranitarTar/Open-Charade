@@ -35,16 +35,49 @@ const pics=[
  dot(59,34,14,y,3)+dot(74,23,14,w,3)+dot(92,23,12,y,3)+dot(103,36,13,w,3)+dot(79,35,13,y,2)+path('M44 38H116L104 81H56Z',r)+path('M57 39L65 80H74L71 39ZM89 39L86 80H95L103 39Z',w,1)+face(80,54),
  rot(-17,rect(34,17,60,62,12,r)+face(58,41))+rot(14,rect(66,13,62,64,12,g)+face(98,42))
 ];
+const heart=path('M80 81C72 73 31 51 39 27Q52 2 80 25Q109 2 120 27C129 51 90 73 80 81Z',r);
+const book=(c)=>rect(52,12,56,70,7,c)+rect(52,69,56,13,6,w)+path('M62 14V68M91 69V85L97 80L101 85V69',y);
+const cross=(x,Y)=>path('M'+x+' '+Y+'h10v10h10v10h-10v10h-10v-10h-10v-10h10Z',r);
+const extra=[
+ heart+face(79,40)+star(110,17,1),
+ path('M60 10L78 25L97 9')+rect(37,23,86,56,10,v)+rect(43,29,60,44,8,b)+dot(113,39,4,y,2)+dot(113,52,4,r,2)+face(73,46),
+ path('M80 33Q68 12 86 8M79 23Q95 0 106 17Q97 28 79 23Z',g)+path('M80 31C28 4 43 90 80 79C117 90 132 4 80 31Z',r)+path('M61 45L72 50M99 45L88 50M72 61Q80 69 88 61'),
+ path('M42 67Q64 51 74 16L103 10L91 25L112 68Z',v)+path('M51 57L104 50L108 65H48Z',y)+rect(34,65,91,13,6,v)+star(77,40,.72),
+ path('M37 67L71 18L85 42L121 57L80 78Z',w)+path('M47 64L71 38L75 62Z',b)+path('M81 63L86 50L106 57Z',r)+path('M55 75L45 84M66 79L62 86',o),
+ path('M80 9L120 24L111 59L80 85L49 59L40 24Z',r)+path('M80 14L113 28L105 56L80 77L55 56L47 28Z',v)+path('M78 20L65 50H79L72 68L99 37H85L94 20Z',y),
+ path('M72 77L50 35L65 12L95 12L110 35L88 77Z',b)+path('M50 35H110M65 12L80 35L95 12M72 77L80 35L88 77')+rect(59,73,42,10,5,y),
+ path('M43 32Q50 17 70 27H90Q110 17 117 32L129 67Q124 87 101 65L96 59H64L59 65Q36 87 31 67Z',w)+path('M46 41H66M56 31V51','none',6)+dot(100,45,5,b,2)+dot(111,35,5,r,2),
+ path('M42 68L72 28',ink,8)+dot(76,24,14,r,3)+path('M33 59L90 47L125 62L68 78Z',v)+path('M33 59V69L68 86L125 72V62L68 77Z',w)+dot(90,58,6,y,2),
+ path('M87 64Q66 85 47 64Q27 41 61 19Q92 2 115 30Q127 53 105 53Q85 51 87 64Z',y)+dot(57,42,7,r,2)+dot(75,28,7,v,2)+dot(96,32,7,b,2)+dot(61,62,6,w,2),
+ book(r)+face(84,36),
+ path('M80 8L93 32L122 36L101 55L106 83L80 69L54 83L59 55L38 36L67 32Z',y)+path('M51 40H109M55 40Q61 67 77 41M83 41Q98 67 105 40',ink),
+ rect(39,70,82,11,2,w)+rect(60,35,40,36,2,o)+path('M55 35L80 8L105 35Z',v)+dot(80,48,9,w,2)+path('M80 43V49L85 50'),
+ path('M35 32L80 11L125 32Z',w)+rect(42,32,76,9,2,y)+[46,65,84,103].map(x=>rect(x,41,10,30,1,w)).join('')+rect(36,71,88,10,2,y),
+ path('M54 82V14','none',6)+path('M55 16Q70 5 88 17T118 17V56Q102 66 86 56T55 56Z',r)+star(85,36,1),
+ dot(100,25,15,y,3)+path('M29 79L69 15L88 49L104 33L130 79Z',v)+path('M50 46L69 15L88 49L69 39L60 50Z',w)+path('M61 79Q113 72 87 62Q78 59 96 53','none',6,b),
+ rect(46,12,68,68,8,w)+path('M56 24H63M63 24V34M58 34H68M65 65L78 33H85L98 65M71 52H91','none',5),
+ rect(51,32,58,48,10,b)+rect(74,17,12,15,2,w)+dot(80,13,6,r,2)+rect(57,42,46,26,6,ink)+dot(70,54,4,g)+dot(90,54,4,g)+path('M44 48V63M116 48V63','none',6),
+ heart+path('M35 48H62L72 35L81 62L91 42L98 48H124','none',4,w),
+ rect(36,13,88,59,9,w)+rect(42,20,76,44,4,ink)+path('M80 24L56 52Q80 67 104 52Z',b)+path('M80 27L71 53M79 44L91 49')+rect(58,72,44,9,4,v),
+ path('M80 23C70 3 48 10 50 25C31 27 30 55 46 58Q46 77 66 73Q76 86 80 71Q97 84 104 67C125 60 130 40 112 31Q110 8 93 13Q85 13 80 23Z','#ff99b8')+path('M80 23V71M50 25Q68 24 61 41M46 58Q55 48 66 56M112 31Q95 26 96 42M104 67Q108 49 97 55'),
+ path('M51 77Q94 29 89 19Q70 13 66 29L59 23Q63 7 87 10Q110 13 98 37L67 84Z',o)+path('M59 23Q69 33 106 75L91 83Q52 40 59 23Z',y),
+ rect(65,13,30,20,6,w)+rect(37,26,86,53,8,w)+cross(75,37)+path('M48 27V78M112 27V78'),
+ path('M56 54L92 28Q91 10 106 12Q118 15 114 27Q131 35 120 47Q111 55 100 44L68 69Q72 88 54 84Q42 80 45 70Q30 65 39 53Q45 46 56 54Z',w)
+];
 async function draw(){
+ require('fs').mkdirSync('out',{recursive:true});
+ const tiles=[];
  const parts=[];
- for(let i=0;i<pics.length;i++){
-  const svg=`<svg xmlns="http://www.w3.org/2000/svg" width="480" height="282" viewBox="0 0 160 94"><g stroke="${ink}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">${star(25,21,.78)+star(135,67,.85)+dot(26,64,3,w)+dot(134,23,3,w)+rot(i%2?7:-6,pics[i])}</g></svg>`;
+ for(let i=0;i<pics.length+extra.length;i++){
+  const svg=`<svg xmlns="http://www.w3.org/2000/svg" width="480" height="282" viewBox="0 0 160 94"><g stroke="${ink}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">${star(25,21,.78)+star(135,67,.85)+dot(26,64,3,w)+dot(134,23,3,w)+rot(i%2?7:-6,(i<pics.length?pics[i]:extra[i-pics.length]))}</g></svg>`;
   const input=await sharp(Buffer.from(svg)).png().toBuffer();
-  require('fs').writeFileSync('assets/art'+i+'.png',input);
+  if(i>=pics.length){
+   const j=i-pics.length;
+   tiles.push({input:await sharp(input).resize(320,188).png().toBuffer(),left:j%4*320,top:Math.floor(j/4)*188});
+  }else require('fs').writeFileSync('assets/art'+i+'.png',input);
   parts.push({input:await sharp(input).resize(160).png().toBuffer(),left:i%3*160,top:Math.floor(i/3)*94});
  }
- await sharp({create:{width:480,height:752,channels:3,background:'#b6a2ff'}}).composite(parts).png().toFile('out/art.png');
+ await sharp({create:{width:480,height:1504,channels:3,background:'#b6a2ff'}}).composite(parts).png().toFile('out/art.png');
+ await sharp({create:{width:1280,height:1128,channels:4,background:'#00000000'}}).composite(tiles).png().toFile('assets/extra.png');
 }
 draw();
-
-

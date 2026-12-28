@@ -46,7 +46,15 @@ class Game {
   return page==2||page==3||page==4||page==8||page==11||page==12;
  }
  static final int[] CLASSICS={0,1,5,3,4,6,7,8,9,11,10,12};
- static final int[][] FOLDERS={{2,20,14},{13,15,17},{16,18,19}};
+ static final int[][] FOLDERS={
+  {2,20,21,22,23,26},{27,14,24,25},{28,29},{30,31,32},
+  {33,34,35,36},{37,38,13,15,17},{39,40,41,44,42,43},{16,18,19}
+ };
+ static Deck combine(List<Deck> source,Set<Integer> selection){
+  Deck mixed=new Deck(new String[]{"","Mit miks","Custom shuffle","Mélange au choix"});
+  for(int id:selection)mixed.cards.addAll(source.get(id).cards);
+  return mixed;
+ }
  static Deck films(Deck all,int index,int section){
   if(section==0)return all;
   Deck result=new Deck(all.title);
@@ -120,6 +128,12 @@ class Game {
  long end;
  int score;
  List<Integer> results=new ArrayList<>();
+ int correct(int i){
+  int value=-results.get(i);
+  results.set(i,value);
+  score+=value;
+  return value;
+ }
  int left(long now){return (int)Math.max(0,end-now);}
  boolean answer(int value,long now){
   if(left(now)==0)return false;
@@ -128,14 +142,3 @@ class Game {
   return true;
  }
 }
-
-
-
-
-
-
-
-
-
-
-

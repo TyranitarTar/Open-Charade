@@ -50,14 +50,23 @@ public class Main extends Activity implements SensorEventListener {
   zero=prefs.getInt("neutral",0);
   downAngle=prefs.getInt("down",25);upAngle=prefs.getInt("up",25);
   motion=prefs.getBoolean("tiltOnly",true);
-  try{decks=Game.read(getAssets().open("cards.txt"));}catch(Exception e){throw new RuntimeException(e);}
+  try{decks=Game.read(getAssets().open("cards.txt"));decks.addAll(Game.read(getAssets().open("extra.txt")));}catch(Exception e){throw new RuntimeException(e);}
   display=new Typeface.Builder(getAssets(),"fredoka.ttf").setFontVariationSettings("'wght' 650").build();
   Game.Deck mix=new Game.Deck(new String[]{"","Alle kategorier","All categories","Toutes catégories"});
   for(Game.Deck d:decks)mix.cards.addAll(d.cards);
   mixIndex=decks.size();decks.add(mix);art=new Bitmap[decks.size()];
-  for(int j=0;j<art.length;j++){
+  Set<String> remembered=prefs.getStringSet("mix16",Collections.emptySet());
+  for(int k=0;k<mixIndex;k++)if(remembered.contains(decks.get(k).title[2]))picked.add(k);
+  try(java.io.InputStream stream=getAssets().open("extra.png")){
+   Bitmap sheet=BitmapFactory.decodeStream(stream);
+   for(int k=21;k<mixIndex;k++){
+    int pos=k-21;
+    art[k]=Bitmap.createBitmap(sheet,(pos%4)*320,(pos/4)*188,320,188);
+   }
+  }catch(java.io.IOException e){throw new RuntimeException(e);}
+  for(int j=0;j<22;j++){
    try(java.io.InputStream stream=getAssets().open("art"+j+".png")){
-    art[j]=BitmapFactory.decodeStream(stream);
+    art[j==21?mixIndex:j]=BitmapFactory.decodeStream(stream);
    }catch(java.io.IOException e){throw new RuntimeException(e);}
   }
   sensors=(SensorManager)getSystemService(SENSOR_SERVICE);
@@ -210,10 +219,67 @@ public class Main extends Activity implements SensorEventListener {
      if(phase==9)closeMenu();home();
     }).show();
  }
+ final Set<Integer> picked=new TreeSet<>();
+ boolean customMix;
+ String mixName(){return t("Mit miks","Custom shuffle","Mon mélange");}
+ String[] folderNames(){
+  return new String[]{t("Film og tv","Film & TV","Films et séries"),t("Fantasy og sci-fi","Fantasy & sci-fi","Fantasy et SF"),
+   t("Spil","Gaming","Jeux vidéo"),t("Kunst og kultur","Arts & culture","Arts et culture"),
+   t("Geografi","Geography","Géographie"),t("Natur og videnskab","Nature & science","Nature et sciences"),
+   t("Medicin","Medicine","Médecine"),t("Fest og fritid","Party & hobbies","Fêtes et loisirs")};
+ }
+ void picker(){
+  LinearLayout p=page(13,PAPER,false);
+  LinearLayout nav=box(true);
+  TextView back=btn("‹",PANEL,this::home);back.setTextSize(25);back.setContentDescription(t("Tilbage","Back","Retour"));
+  add(nav,back,50,1,3);add(nav,fit(mixName(),24,themeText),52,4,0);
+  add(nav,btn(t("Ryd","Clear","Vider"),PANEL,()->{picked.clear();picker();}),50,1.5f,3);
+  line(p,nav);
+  TextView status=fit("",16,secondary);add(p,status,32,0,0);
+  ScrollView scroll=new ScrollView(this);
+  LinearLayout list=box(false);scroll.addView(list);add(p,scroll,0,1,0);
+  TextView next=btn(t("Fortsæt","Continue","Continuer")+"  →",VIOLET,()->{
+   Set<String> saved=new HashSet<>();
+   for(int id:picked)saved.add(decks.get(id).title[2]);
+   prefs.edit().putStringSet("mix16",saved).apply();
+   customMix=true;index=mixIndex;section=0;setup();
+  });
+  line(p,next);
+  int[] counts=new int[mixIndex];
+  for(int i=0;i<mixIndex;i++)counts[i]=session.remaining(decks.get(i));
+  Runnable update=()->{
+   int total=0;
+   for(int id:picked)total+=counts[id];
+   status.setText(picked.size()+t(" kategorier"," decks"," catégories")+"   ·   "+total+t(" kort tilbage"," cards left"," cartes restantes"));
+   next.setEnabled(total>0);next.setAlpha(total>0?1f:.45f);
+  };
+  String[] names=folderNames();
+  for(int f=-1;f<Game.FOLDERS.length;f++){
+   int[] group=f<0?Game.CLASSICS:Game.FOLDERS[f];
+   line(list,heading(f<0?t("Klassikere","Classics","Classiques"):names[f]));
+   for(int k:group){
+    LinearLayout row=box(true);
+    add(row,sticker(k),42,1,0);
+    TextView title=fit(decks.get(k).title[lang+1],18,themeText);
+    title.setGravity(Gravity.START|Gravity.CENTER_VERTICAL);
+    add(row,title,52,3.8f,0);add(row,fit(""+counts[k],15,secondary),48,.8f,0);
+    TextView mark=label("",19,accent);add(row,mark,48,.8f,0);
+    Runnable draw=()->{
+     boolean selected=picked.contains(k);
+     round(row,selected?(light?0xffe6dcff:0xff412e70):soft,15);
+     mark.setText(selected?"✓":"+");mark.setTextColor(selected?accent:secondary);
+     row.setSelected(selected);
+    };
+    draw.run();
+    row.setFocusable(true);
+    row.setOnClickListener(v->{if(!picked.remove(k))picked.add(k);draw.run();update.run();});
+    add(list,row,54,0,3);
+   }
+  }
+  update.run();
+ }
  void folders(LinearLayout p){
-  String[] names={t("Film og eventyr","Films & fantasy","Cinéma et contes"),
-   t("Natur og univers","Nature & space","Nature et espace"),
-   t("Fest og fritid","Party & hobbies","Fêtes et loisirs")};
+  String[] names=folderNames();
   for(int i=0;i<Game.FOLDERS.length;i++){
    final int k=i;
    LinearLayout row=box(true);round(row,soft,19);
@@ -232,7 +298,7 @@ public class Main extends Activity implements SensorEventListener {
   }
  }
  void home(){
-  global=false;section=0;
+  global=false;section=0;customMix=false;
   LinearLayout p=page(0,PAPER,true),top=box(true);
   TextView menu=btn("☰",PANEL,this::openMenu);
   menu.setTypeface(Typeface.DEFAULT_BOLD);menu.setTextSize(22);menu.setContentDescription("Menu");
@@ -243,7 +309,10 @@ public class Main extends Activity implements SensorEventListener {
   add(top,brand,62,4.6f,1);
   add(top,btn(new String[]{"DA","EN","FR"}[lang],PANEL,this::language),50,1,2);
   line(p,top);
-  line(p,btn(t("Bland alle kategorier","Shuffle all categories","Mélanger les catégories")+"  ↝",VIOLET,()->{index=mixIndex;section=0;setup();}));
+  LinearLayout shuffle=box(true);
+  add(shuffle,btn(t("Bland alle","Shuffle all","Tout mélanger"),PANEL,()->{customMix=false;index=mixIndex;section=0;setup();}),56,1,3);
+  add(shuffle,btn(mixName(),VIOLET,this::picker),56,1,3);
+  add(p,shuffle,-2,0,0);
   line(p,heading(t("Klassikere","Classics","Classiques")));
   tileRow(p,Game.CLASSICS);
   line(p,heading(t("Temaer","Special categories","Thèmes")));
@@ -293,7 +362,7 @@ public class Main extends Activity implements SensorEventListener {
   line(p,btn(t("‹  Kategorier","‹  Categories","‹  Catégories"),PANEL,this::closeMenu));
   line(p,btn(settingsTitle(),VIOLET,()->{closeMenu();settings();}));
   line(p,btn(historyTitle(),PANEL,()->{closeMenu();history();}));
-  line(p,label("v1.5",15,secondary));
+  line(p,label("v1.6",15,secondary));
   root.addView(shade);scroll.setTranslationX(-width);scroll.animate().translationX(0).setDuration(180).start();
  }
  void refreshOptions(){if(global)settings();else setup();}
@@ -354,7 +423,7 @@ public class Main extends Activity implements SensorEventListener {
   LinearLayout p=page(6,PAPER,true);
   line(p,btn("‹   "+t("Tilbage","Back","Retour"),PANEL,this::home));
   line(p,heading(historyTitle()));
-  line(p,label(t("Installeret","Installed","Installée")+"   ·   1.5",16,secondary));
+  line(p,label(t("Installeret","Installed","Installée")+"   ·   1.6",16,secondary));
   line(p,btn(t("Søg efter opdateringer","Check for updates","Vérifier les mises à jour"),LIME,()->Updates.check(this)));
   try(java.io.BufferedReader in=new java.io.BufferedReader(new java.io.InputStreamReader(getAssets().open("history.txt"),"UTF-8"))){
    String version;
@@ -509,13 +578,14 @@ public class Main extends Activity implements SensorEventListener {
  }
  void setup(){
   global=false;
-  chosen=Game.films(decks.get(index),index,section);
+  chosen=customMix?Game.combine(decks,picked):Game.films(decks.get(index),index,section);
   LinearLayout p=page(1,PAPER,true);
   LinearLayout nav=box(true);
   TextView back=btn("‹",PANEL,this::home);back.setTextSize(27);
   back.setContentDescription(t("Tilbage","Back","Retour"));add(nav,back,50,1,2);
   add(nav,fit(category(),28,themeText),56,4,0);
   add(nav,sticker(index),56,1.5f,0);line(p,nav);
+  if(customMix)line(p,btn(t("Rediger miks","Edit mix","Modifier le mélange")+"   ·   "+picked.size(),PANEL,this::picker));
   if(index==2||index==20){
    String[] names=filmGroups();
    String[] choices=names.clone();
@@ -643,7 +713,13 @@ public class Main extends Activity implements SensorEventListener {
   add(result,sticker(index),88,0,0);
   TextView score=label(""+game.score,58,LIME);
   line(result,score);
-  line(result,label(t("Rigtige","Correct","Trouvés")+"   ·   "+(game.results.size()-game.score)+t(" pas"," passed"," passés"),18,WHITE));
+  TextView totals=label("",18,WHITE);
+  line(result,totals);
+  Runnable recount=()->{
+   score.setText(""+game.score);
+   totals.setText(t("Rigtige","Correct","Trouvés")+"   ·   "+(game.results.size()-game.score)+t(" pas"," passed"," passés"));
+  };
+  recount.run();
   line(p,result);
   if(game.score>0&&android.animation.ValueAnimator.areAnimatorsEnabled()){
    score.setScaleX(.25f);score.setScaleY(.25f);score.setRotation(-10);
@@ -657,12 +733,27 @@ public class Main extends Activity implements SensorEventListener {
   }else line(p,btn(t("Spil igen","Play again","Rejouer")+"   →",LIME,this::start));
   line(p,btn(t("Skift tid","Change time","Changer la durée"),PANEL,this::setup));
   line(p,btn(t("Skift kategori","Change category","Autre catégorie"),PANEL,this::home));
-  if(!game.results.isEmpty())line(p,heading(t("Rundens kort","Round recap","Récapitulatif")));
+  if(!game.results.isEmpty()){
+   line(p,heading(t("Rundens kort","Round recap","Récapitulatif")));
+   line(p,label(t("Tryk på et kort for at rette svaret.","Tap a card to switch between correct and pass.","Touche une carte pour changer le résultat."),16,secondary));
+  }
   for(int i=0;i<game.results.size();i++){
-   boolean ok=game.results.get(i)==1;
-   TextView v=label((ok?"✓  ":"↑  ")+card(i),18,ok?LIME:PEACH);
+   int pos=i;
+   TextView v=label("",18,WHITE);
    v.setGravity(Gravity.START|Gravity.CENTER_VERTICAL);v.setPadding(dp(16),dp(10),dp(12),dp(10));
-   round(v,PANEL,14);line(p,v);
+   v.setMinHeight(dp(52));v.setFocusable(true);
+   Runnable draw=()->{
+    boolean ok=game.results.get(pos)==1;
+    v.setText((ok?"✓  ":"↑  ")+card(pos));
+    v.setContentDescription(card(pos)+"   "+(ok?t("Rigtigt","Correct","Trouvé"):t("Pas","Pass","Passé")));
+    v.setTextColor(ok?LIME:PEACH);round(v,ok?0xff233f43:0xff502c44,14);
+   };
+   draw.run();press(v);
+   v.setOnClickListener(x->{
+    game.correct(pos);draw.run();recount.run();
+    Toast.makeText(this,game.score+" / "+game.results.size()+"   "+t("rigtige","correct","trouvés"),Toast.LENGTH_SHORT).show();
+   });
+   line(p,v);
   }
  }
  public void onBackPressed(){
@@ -680,17 +771,3 @@ public class Main extends Activity implements SensorEventListener {
   effects.close();super.onDestroy();
  }
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-

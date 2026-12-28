@@ -1,7 +1,7 @@
 {
-  "version": "1.5",
-  "sha256": "c4cd03913f98fc08aa6bdeb0a85845679a36097ff71379921d5245c2a59f7b98",
-  "da": "12 klassikere, tre temamapper og ingen gentagelser før en ny session. Skærmen låses under spillet. Vælg lyst eller mørkt tema, menuikon og vibration. Nye lyde og animationer.",
-  "fr": "12 classiques, trois dossiers et aucune répétition avant une nouvelle session. Orientation verrouillée en jeu. Choisis le thème clair ou sombre, l’icône du menu et les vibrations. Nouveaux sons et animations.",
-  "en": "12 classics, three themed folders and no repeats until you start a new session. Orientation locks during play. Choose a light or dark theme, menu icon and vibration. New sound effects and animations."
+  "da": "45 kategorier og 3.000 kort på hvert sprog. Vælg Mit miks for at kombinere kategorier. Tryk på et kort efter runden for at skifte mellem rigtigt og pas.",
+  "sha256": "2f25bcc350faab6ffe782397bb05f82e7c63a084e85f9b644d8ef45e5e204da3",
+  "en": "45 decks and 3,000 cards per language. Choose Custom shuffle to combine decks. Tap a card in the round recap to switch between correct and pass.",
+  "fr": "45 catégories et 3 000 cartes par langue. Combine les catégories avec Mon mélange. Touche une carte dans le récapitulatif pour corriger son résultat.",
+  "version": "1.6"
 }

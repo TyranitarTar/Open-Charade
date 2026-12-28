@@ -16,16 +16,19 @@ public class Check {
   ZipFile apk=new ZipFile("OpenCharade.apk");
   check(apk.getEntry("classes.dex")!=null);
   List<Game.Deck> decks=Game.read(apk.getInputStream(apk.getEntry("assets/cards.txt")));
-  check(decks.size()==21);
+  decks.addAll(Game.read(apk.getInputStream(apk.getEntry("assets/extra.txt"))));
+  check(decks.size()==45);
+  check(apk.getEntry("assets/extra.png").getSize()>10000);
+  check(Release.newer("1.6","1.5"));
   Set<Integer> tiles=new HashSet<>();
   check(Game.CLASSICS.length==12);
   for(int state:new int[]{0,1,5,6,7,9,10})check(!Game.horizontal(state));
   for(int state:new int[]{2,3,4,8,11,12})check(Game.horizontal(state));
   check(apk.getEntry("res/mipmap-anydpi-v26/launcher.xml")!=null);
   for(int i=0;i<5;i++)check(apk.getEntry("res/drawable/badge"+i+".xml")!=null);
-  for(int id:Game.CLASSICS)check(id>=0&&id<21&&tiles.add(id));
-  for(int[] list:Game.FOLDERS)for(int id:list)check(id>=0&&id<21&&tiles.add(id));
-  check(tiles.size()==21);
+  for(int id:Game.CLASSICS)check(id>=0&&id<45&&tiles.add(id));
+  for(int[] list:Game.FOLDERS)for(int id:list)check(id>=0&&id<45&&tiles.add(id));
+  check(tiles.size()==45);
   for(int id:new int[]{2,20}){
    Game.Deck all=decks.get(id),first=Game.films(all,id,1),second=Game.films(all,id,2);
    check(first.cards.size()==(id==2?40:30)&&second.cards.size()==(id==2?20:15));
@@ -47,16 +50,16 @@ public class Check {
   for(int lang=0;lang<3;lang++){
    Set<String> words=new HashSet<>();
    for(Game.Deck d:decks)for(String[] row:d.cards)if(!words.add(row[lang].toLowerCase(Locale.ROOT)))throw new AssertionError(row[lang]);
-   check(words.size()==1530);
+   check(words.size()==3000);
   }
   try(BufferedReader in=new BufferedReader(new InputStreamReader(apk.getInputStream(apk.getEntry("assets/history.txt")),"UTF-8"))){
-   for(String version:new String[]{"1.5","1.4.1","1.4","1.3","1.2","1.1","1.0"}){
+   for(String version:new String[]{"1.6","1.5","1.4.1","1.4","1.3","1.2","1.1","1.0"}){
     check(version.equals(in.readLine()));
     for(int i=0;i<3;i++)check(in.readLine().length()>20);
    }
   }
   for(Game.Deck d:decks){
-   check(d.cards.size()==(d==decks.get(2)?60:d==decks.get(20)?45:75));
+   check(d.cards.size()>=45&&d.cards.size()<=75);
    for(int lang=0;lang<3;lang++){
     Set<String> seen=new HashSet<>();
     for(String[] card:d.cards)check(!card[lang].trim().isEmpty()&&seen.add(card[lang]));
@@ -67,12 +70,21 @@ public class Check {
   for(Game.Deck d:decks)mix.cards.addAll(d.cards);
   Game.Deck disney=decks.get(2),pixar=Game.films(disney,2,2);
   for(int i:session.draw(pixar))check(session.show(pixar.cards.get(i)));
-  check(session.draw(pixar).isEmpty()&&session.remaining(disney)==40&&session.remaining(mix)==1510);
+  check(session.draw(pixar).isEmpty()&&session.remaining(disney)==40&&session.remaining(mix)==2980);
+  check(Game.combine(decks,new HashSet<>()).cards.isEmpty());
+  Game.Deck custom=Game.combine(decks,new TreeSet<>(Arrays.asList(2,39,40,39)));
+  check(custom.cards.size()==180&&session.remaining(custom)==160);
+  for(int id:session.draw(custom)){
+   String[] row=custom.cards.get(id);
+   check(disney.cards.contains(row)||decks.get(39).cards.contains(row)||decks.get(40).cards.contains(row));
+   check(session.show(row));
+  }
+  check(session.draw(custom).isEmpty()&&session.remaining(mix)==2820);
   Game.Session saved=new Game.Session();saved.seen.addAll(session.seen);
   for(int i:saved.draw(mix).subList(0,200))check(saved.show(mix.cards.get(i)));
   for(Game.Deck deck:decks)for(int i:saved.draw(deck))check(saved.show(deck.cards.get(i)));
-  check(saved.seen.size()==1530&&saved.draw(mix).isEmpty());
-  saved.seen.clear();check(saved.remaining(mix)==1530);
+  check(saved.seen.size()==3000&&saved.draw(mix).isEmpty());
+  saved.seen.clear();check(saved.remaining(mix)==3000);
   for(int i=0;i<22;i++)check(apk.getEntry("assets/art"+i+".png").getSize()>100);
   check(apk.getEntry("assets/fredoka.ttf")!=null);
   for(int s:Game.TIMES)check(Game.valid(s));
@@ -110,20 +122,10 @@ public class Check {
   Game g=new Game();g.end=10000;
   check(g.left(100)==9900&&g.answer(1,200)&&g.answer(-1,9999)&&!g.answer(1,10000));
   check(g.score==1&&g.results.size()==2&&g.left(10001)==0);
-  System.out.println("PASS: landscape play, portrait menus, 5 badges, update comparison and fallback, APK contents, 1530 x 3, history, session restore, art, timer, no repeats across modes, 51 offsets, film groups, 2601 tilt pairs, score, deadline");
+  check(g.correct(1)==1&&g.score==2);
+  check(g.correct(1)==-1&&g.score==1);
+  check(g.correct(0)==-1&&g.score==0);
+  check(g.correct(0)==1&&g.score==1&&g.results.size()==2);
+  System.out.println("PASS: custom mix, score corrections, landscape play, portrait menus, 5 badges, update comparison and fallback, APK contents, 3000 x 3, history, session restore, art, timer, no repeats across modes, 51 offsets, film groups, 2601 tilt pairs, score, deadline");
  }
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
